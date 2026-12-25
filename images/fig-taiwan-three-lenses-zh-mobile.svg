@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1120" width="720" height="1120" role="img" aria-labelledby="t d" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<title id="t">站在台灣看這份戰略：三類讀者的行動重點</title>
+<desc id="d">政府、國軍、企業三類讀者的行動重點並列比較。</desc>
+<style>
+.draw{stroke-dasharray:1;stroke-dashoffset:0;animation:draw .5s ease-out both}
+@keyframes draw{from{stroke-dashoffset:1;opacity:.35}to{stroke-dashoffset:0;opacity:1}}
+@media (prefers-reduced-motion: reduce){.draw{animation:none}}
+</style>
+<rect width="720" height="1120" fill="#f3f5f8"/>
+<text x="360" y="56" font-size="32" font-weight="700" fill="#0f172a" text-anchor="middle">站在台灣看這份戰略：三類讀者的行動重點</text>
+<text x="360" y="104" font-size="25" fill="#465366" text-anchor="middle">摘要點名第一島鏈但未提到台灣；</text>
+<text x="360" y="139" font-size="25" fill="#465366" text-anchor="middle">以下為對應不同角色的本文推演</text>
+
+<rect x="30" y="168" width="660" height="252" rx="10" fill="#ffffff" stroke="#cdd6e4" stroke-width="1.5"/>
+<rect x="46" y="184" width="628" height="108" rx="8" fill="#eaeff6"/>
+<rect class="draw" style="animation-delay:.1s" x="30" y="168" width="660" height="252" rx="10" fill="none" stroke="#1a4f82" stroke-width="3" pathLength="1"/>
+<text x="360" y="228" font-size="29" font-weight="700" fill="#0f172a" text-anchor="middle">政府與資安主管機關</text>
+<text x="360" y="271" font-size="27" font-weight="700" fill="#1a4f82" text-anchor="middle">主權與聯防指標</text>
+<path d="M320 312H400" fill="none" stroke="#cdd6e4" stroke-width="3"/>
+<path class="draw" style="animation-delay:.3s" d="M320 312H400" fill="none" stroke="#1a4f82" stroke-width="3" pathLength="1"/>
+<text x="360" y="356" font-size="25" fill="#0f172a" text-anchor="middle">對接 HFO 成果要求，先用日誌完整率、</text>
+<text x="360" y="396" font-size="25" fill="#0f172a" text-anchor="middle">通報時效與修復率證明自身韌性</text>
+
+<rect x="30" y="440" width="660" height="252" rx="10" fill="#ffffff" stroke="#cdd6e4" stroke-width="1.5"/>
+<rect x="46" y="456" width="628" height="108" rx="8" fill="#eaeff6"/>
+<rect class="draw" style="animation-delay:.45s" x="30" y="440" width="660" height="252" rx="10" fill="none" stroke="#1a365d" stroke-width="3" pathLength="1"/>
+<text x="360" y="500" font-size="29" font-weight="700" fill="#0f172a" text-anchor="middle">國軍與國防資安單位</text>
+<text x="360" y="543" font-size="27" font-weight="700" fill="#1a365d" text-anchor="middle">整合與降級作戰</text>
+<path d="M320 584H400" fill="none" stroke="#cdd6e4" stroke-width="3"/>
+<path class="draw" style="animation-delay:.65s" d="M320 584H400" fill="none" stroke="#1a365d" stroke-width="3" pathLength="1"/>
+<text x="360" y="628" font-size="25" fill="#0f172a" text-anchor="middle">借鏡跨領域指管整合，強化 DCI 與中斷時的</text>
+<text x="360" y="668" font-size="25" fill="#0f172a" text-anchor="middle">手動／離線運作演練</text>
+
+<rect x="30" y="712" width="660" height="252" rx="10" fill="#ffffff" stroke="#cdd6e4" stroke-width="1.5"/>
+<rect x="46" y="728" width="628" height="108" rx="8" fill="#f8f1e8"/>
+<rect class="draw" style="animation-delay:.8s" x="30" y="712" width="660" height="252" rx="10" fill="none" stroke="#8a5520" stroke-width="3" pathLength="1"/>
+<text x="360" y="772" font-size="29" font-weight="700" fill="#0f172a" text-anchor="middle">企業與關鍵基礎設施</text>
+<text x="360" y="815" font-size="27" font-weight="700" fill="#8a5520" text-anchor="middle">護欄與營運持續</text>
+<path d="M320 856H400" fill="none" stroke="#cdd6e4" stroke-width="3"/>
+<path class="draw" style="animation-delay:1s" d="M320 856H400" fill="none" stroke="#8a5520" stroke-width="3" pathLength="1"/>
+<text x="360" y="900" font-size="25" fill="#0f172a" text-anchor="middle">嚴守自有網路邊界（不可自行反擊），落實</text>
+<text x="360" y="940" font-size="25" fill="#0f172a" text-anchor="middle">離線備份、供應商條款與 AI 核准分級</text>
+
+<rect x="30" y="990" width="660" height="108" rx="10" fill="#f8f1e8" stroke="#8a5520" stroke-width="1.5"/>
+<rect class="draw" style="animation-delay:1.2s" x="30" y="990" width="660" height="108" rx="10" fill="none" stroke="#8a5520" stroke-width="3" pathLength="1"/>
+<text x="360" y="1035" font-size="25" font-weight="700" fill="#8a5520" text-anchor="middle">邊界提醒：以上為本文對應推演，</text>
+<text x="360" y="1074" font-size="25" font-weight="700" fill="#8a5520" text-anchor="middle">非美方對台承諾，亦非鼓勵民間駭回</text>
+</svg>

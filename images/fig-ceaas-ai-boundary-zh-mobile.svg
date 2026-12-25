@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1140" width="720" height="1140" role="img" aria-labelledby="t d" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif"><title id="t">CEaaS 與 SI 協作：速度擴張背後的治理問題</title><desc id="d">民間夥伴與 CEaaS 經軍方指揮與監督，連到 SI 模型與聯合部隊；下方列出公開摘要未回答的四個問題。</desc>
+<style>
+@keyframes fade{from{opacity:.45}to{opacity:1}}
+@keyframes rise{from{opacity:.4;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.a1{animation:fade .7s ease-out .1s 1 both}
+.b1{animation:rise .7s ease-out .35s 1 both}
+.a2{animation:fade .7s ease-out .4s 1 both}
+.b2{animation:rise .7s ease-out .65s 1 both}
+.a3{animation:fade .7s ease-out .7s 1 both}
+.c1{animation:fade .7s ease-out 1s 1 both}
+@media (prefers-reduced-motion:reduce){.a1,.a2,.a3,.b1,.b2,.c1{animation:none!important}}
+</style>
+<rect x="0" y="0" width="720" height="1140" fill="#f3f5f8"/>
+<rect x="40" y="22" width="60" height="4" fill="#8a5520"/>
+<text x="40" y="68" font-size="30" font-weight="700" fill="#0f172a" font-family="'Noto Serif TC','Songti TC','PMingLiU',serif">CEaaS 與 SI 協作：速度擴張背後的治理問題</text>
+<text x="40" y="110" font-size="25" fill="#465366">摘要明確寫出要加快與擴大，</text>
+<text x="40" y="145" font-size="25" fill="#465366">但核准、歸因與停止機制並未在公開版交代</text>
+
+<rect x="40" y="172" width="624" height="226" fill="#ffffff" stroke="#cdd6e4"/>
+<rect x="40" y="172" width="5" height="226" fill="#1a4f82"/>
+<g transform="translate(58 205)"><g class="a1">
+<path fill="none" stroke="#1a4f82" stroke-width="1.5" d="M34 12H120L176 56H260M82 46H120L176 68H260M20 80H260M66 114H120L176 92H260M40 148H120L176 104H260"/>
+<g stroke="#1a4f82" stroke-width="2"><rect x="23" y="1" width="22" height="22" fill="#ffffff"/><rect x="71" y="35" width="22" height="22" fill="#1a365d"/><rect x="9" y="69" width="22" height="22" fill="#ffffff"/><rect x="55" y="103" width="22" height="22" fill="#1a365d"/><rect x="29" y="137" width="22" height="22" fill="#ffffff"/></g>
+<path fill="#1a4f82" d="M116 8h8v8h-8zM116 42h8v8h-8zM116 76h8v8h-8zM116 110h8v8h-8zM116 144h8v8h-8z"/>
+</g></g>
+<text x="340" y="276" font-size="29" font-weight="700" fill="#0f172a">民間夥伴與 CEaaS</text>
+<text x="340" y="320" font-size="25" fill="#465366">技術、網路視野與任務支援</text>
+<g class="b1"><path d="M188 403V427M180 419L188 427L196 419" fill="none" stroke="#8a5520" stroke-width="2.5"/></g>
+
+<rect x="40" y="432" width="624" height="226" fill="#1a365d"/>
+<rect x="40" y="432" width="5" height="226" fill="#8a5520"/>
+<g transform="translate(58 465)"><g class="a2">
+<path fill="none" stroke="#cdd6e4" stroke-width="1.5" d="M0 56H260M0 68H260M0 80H260M0 92H260M0 104H260"/>
+<path fill="#ffffff" d="M44 0h24v42h-24zM118 0h24v42h-24zM192 0h24v42h-24zM44 118h24v42h-24zM118 118h24v42h-24zM192 118h24v42h-24z"/>
+<path fill="#8a5520" d="M44 42h24v6h-24zM118 42h24v6h-24zM192 42h24v6h-24zM44 112h24v6h-24zM118 112h24v6h-24zM192 112h24v6h-24z"/>
+<path fill="none" stroke="#f8f1e8" stroke-width="2" stroke-dasharray="5 5" d="M56 48V112M130 48V112M204 48V112"/>
+</g></g>
+<text x="340" y="536" font-size="29" font-weight="700" fill="#ffffff">軍方指揮與監督</text>
+<text x="340" y="580" font-size="25" fill="#ffffff">授權、國際法與政策限制</text>
+<g class="b2"><path d="M188 663V687M180 679L188 687L196 679" fill="none" stroke="#8a5520" stroke-width="2.5"/></g>
+
+<rect x="40" y="692" width="624" height="226" fill="#ffffff" stroke="#cdd6e4"/>
+<rect x="40" y="692" width="5" height="226" fill="#1a4f82"/>
+<g transform="translate(58 725)"><g class="a3">
+<path fill="none" stroke="#1a4f82" stroke-width="1.5" d="M0 56H40L84 12H230M0 68H40L84 46H230M0 80H230M0 92H40L84 114H230M0 104H40L84 148H230M230 12V148"/>
+<path fill="#1a365d" d="M142 2h20v20h-20zM176 36h20v20h-20zM142 70h20v20h-20zM176 104h20v20h-20zM142 138h20v20h-20z"/>
+<path stroke="#8a5520" stroke-width="2.5" d="M126 12H142M160 46H176M126 80H142M160 114H176M126 148H142"/>
+<g fill="#ffffff" stroke="#8a5520" stroke-width="2.5"><circle cx="116" cy="12" r="10"/><circle cx="150" cy="46" r="10"/><circle cx="116" cy="80" r="10"/><circle cx="150" cy="114" r="10"/><circle cx="116" cy="148" r="10"/></g>
+<path fill="#1a4f82" d="M225 7h10v10h-10zM225 41h10v10h-10zM225 75h10v10h-10zM225 109h10v10h-10zM225 143h10v10h-10z"/>
+</g></g>
+<text x="340" y="796" font-size="29" font-weight="700" fill="#0f172a">SI 模型與聯合部隊</text>
+<text x="340" y="840" font-size="25" fill="#465366">異常偵測、預測與人機協同</text>
+
+<g class="c1"><path d="M664 545H690V1038H680" fill="none" stroke="#8a5520" stroke-width="2" stroke-dasharray="6 5"/></g>
+<rect x="40" y="972" width="640" height="132" fill="#f8f1e8" stroke="#8a5520" stroke-width="1.5"/>
+<rect x="40" y="972" width="6" height="132" fill="#8a5520"/>
+<text x="64" y="1028" font-size="25" font-weight="700" fill="#8a5520">公開摘要待補問題：誰核准 · 如何歸因 ·</text>
+<text x="64" y="1070" font-size="25" font-weight="700" fill="#8a5520">出錯怎麼停 · 如何防模型竊取</text>
+<g class="c1" fill="#ffffff" stroke="#8a5520" stroke-width="2" stroke-dasharray="6 5"><rect x="582" y="1000" width="32" height="32"/><rect x="626" y="1000" width="32" height="32"/><rect x="582" y="1044" width="32" height="32"/><rect x="626" y="1044" width="32" height="32"/></g>
+</svg>

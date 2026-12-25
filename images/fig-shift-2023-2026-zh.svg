@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" role="img" aria-labelledby="t d" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif"><title id="t">戰略重心轉移：2023 與 2026 關鍵差異</title><desc id="d">四組對照軸由 2023 走向 2026：AI 定位、防禦姿態、私部門角色與衡量指標。</desc>
+<style>
+@keyframes fade{from{opacity:.45}to{opacity:1}}
+@keyframes slide{from{opacity:.4;transform:translateX(-10px)}to{opacity:1;transform:none}}
+.a1{animation:fade .7s ease-out .1s 1 both}
+.a2{animation:fade .7s ease-out .25s 1 both}
+.a3{animation:fade .7s ease-out .4s 1 both}
+.a4{animation:fade .7s ease-out .55s 1 both}
+.b1{animation:slide .7s ease-out .3s 1 both}
+.b2{animation:slide .7s ease-out .5s 1 both}
+.b3{animation:slide .7s ease-out .7s 1 both}
+.b4{animation:slide .7s ease-out .9s 1 both}
+@media (prefers-reduced-motion:reduce){.a1,.a2,.a3,.a4,.b1,.b2,.b3,.b4{animation:none!important}}
+</style>
+<rect x="0" y="0" width="1200" height="580" fill="#f3f5f8"/>
+<rect x="48" y="24" width="64" height="4" fill="#8a5520"/>
+<text x="48" y="70" font-size="36" font-weight="700" fill="#0f172a" font-family="'Noto Serif TC','Songti TC','PMingLiU',serif">戰略重心轉移：2023 與 2026 關鍵差異</text>
+<text x="48" y="104" font-size="19" fill="#465366">由被動研究與原則治理，轉向主動對抗、超級智慧實戰與私部門協作</text>
+<rect x="248" y="128" width="380" height="382" fill="#ffffff" stroke="#cdd6e4"/>
+<rect x="248" y="128" width="380" height="46" fill="#eaeff6" stroke="#cdd6e4"/>
+<rect x="700" y="128" width="452" height="382" fill="#1a365d"/>
+<rect x="700" y="128" width="452" height="46" fill="#0f172a"/>
+<rect x="700" y="128" width="452" height="4" fill="#8a5520"/>
+<path fill="none" stroke="#cdd6e4" d="M48 174H248M48 258H248M48 342H248M48 426H248M48 510H248"/>
+<path fill="none" stroke="#d6dde8" d="M248 258H628M248 342H628M248 426H628"/>
+<path fill="none" stroke="#24466e" stroke-width="1.5" d="M728 258H1124M728 342H1124M728 426H1124"/>
+<text x="272" y="158" font-size="20" font-weight="700" fill="#465366">2023</text>
+<text x="728" y="158" font-size="20" font-weight="700" fill="#ffffff">2026</text>
+
+<g transform="translate(48 196)"><g class="a1"><path d="M18 20H24" stroke="#8a5520" stroke-width="2"/><circle cx="10" cy="20" r="8" fill="#ffffff" stroke="#1a4f82" stroke-width="2"/><rect x="24" y="12" width="16" height="16" fill="#1a365d"/></g></g>
+<text x="104" y="224" font-size="22" font-weight="700" fill="#0f172a">AI 定位</text>
+<text x="272" y="223" font-size="19" fill="#465366">研究與負責任 AI 原則</text>
+<g class="b1"><path d="M642 216H686M677 208L686 216L677 224" fill="none" stroke="#8a5520" stroke-width="2.5"/></g>
+<text x="728" y="224" font-size="23" font-weight="600" fill="#ffffff">加速部署 SI 實戰與人機協同</text>
+
+<g transform="translate(48 280)"><g class="a2"><rect x="0" y="4" width="8" height="32" fill="#1a365d"/><rect x="12" y="5" width="7" height="30" fill="#ffffff" stroke="#1a4f82" stroke-width="2"/><path d="M23 20H39M33 13L39 20L33 27" fill="none" stroke="#8a5520" stroke-width="2"/></g></g>
+<text x="104" y="308" font-size="22" font-weight="700" fill="#0f172a">防禦姿態</text>
+<text x="272" y="307" font-size="19" fill="#465366">被動回應為主（Defensive Crouch）</text>
+<g class="b2"><path d="M642 300H686M677 292L686 300L677 308" fill="none" stroke="#8a5520" stroke-width="2.5"/></g>
+<text x="728" y="308" font-size="23" font-weight="600" fill="#ffffff">入侵前偵測瓦解與主動對抗</text>
+
+<g transform="translate(48 364)"><g class="a3"><rect x="1" y="5" width="22" height="22" fill="#ffffff" stroke="#1a4f82" stroke-width="2"/><rect x="15" y="15" width="24" height="20" fill="#1a365d"/><rect x="15" y="15" width="8" height="12" fill="#8a5520"/></g></g>
+<text x="104" y="392" font-size="22" font-weight="700" fill="#0f172a">私部門角色</text>
+<text x="272" y="391" font-size="19" fill="#465366">資訊分享與承包人力</text>
+<g class="b3"><path d="M642 384H686M677 376L686 384L677 392" fill="none" stroke="#8a5520" stroke-width="2.5"/></g>
+<text x="728" y="392" font-size="23" font-weight="600" fill="#ffffff">CEaaS 直接支援任務與規模化</text>
+
+<g transform="translate(48 448)"><g class="a4"><path d="M0 37H40" stroke="#1a4f82" stroke-width="2"/><rect x="3" y="25" width="8" height="12" fill="#ffffff" stroke="#1a4f82" stroke-width="2"/><rect x="16" y="17" width="8" height="20" fill="#ffffff" stroke="#1a4f82" stroke-width="2"/><rect x="29" y="4" width="9" height="33" fill="#8a5520"/></g></g>
+<text x="104" y="476" font-size="22" font-weight="700" fill="#0f172a">衡量指標</text>
+<text x="272" y="475" font-size="19" fill="#465366">人員規模與行動數量</text>
+<g class="b4"><path d="M642 468H686M677 460L686 468L677 476" fill="none" stroke="#8a5520" stroke-width="2.5"/></g>
+<text x="728" y="476" font-size="23" font-weight="600" fill="#ffffff">對聯合部隊的戰略成果</text>
+
+<text x="48" y="548" font-size="17" fill="#465366">資料依據：2026 DoW 網路戰略非機密摘要與 2023 年公開戰略對照</text>
+</svg>

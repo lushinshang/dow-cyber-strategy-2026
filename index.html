@@ -1,0 +1,1552 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f7b6c%27/%3E%3Cpath d=%27M12 46 26 30l8 8 18-22%27 stroke=%27white%27 stroke-width=%277%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+<title>美國《2026 年戰爭部網路戰略》深度導讀：台灣政府、軍方與企業該看懂什麼</title>
+<meta name="description" content="站在台灣政府、軍方與企業的角度解讀美國戰爭部（DoW）2026-12-24 公布的《2026 年網路戰略（非機密摘要）》，釐清 EO 14347 名稱、EO 14434 超級智慧用語、CEaaS 與國際法限制，附十項戰略倡議互動探索器與完整繁中譯本。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="美國《2026 年戰爭部網路戰略》深度導讀：台灣政府、軍方與企業該看懂什麼">
+<meta property="og:description" content="站在台灣政府、軍方與企業的角度解讀美國戰爭部（DoW）2026-12-24 公布的《2026 年網路戰略（非機密摘要）》，釐清 EO 14347 名稱、EO 14434 超級智慧用語、CEaaS 與國際法限制，附十項戰略倡議互動探索器與完整繁中譯本。">
+<meta property="og:image" content="https://lushinshang.github.io/dow-cyber-strategy-2026/images/og-hero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="從被動防禦盾牆演化為全域整合、超級智慧人機協同與公私協力網路節點的古銅簡報社論主視覺">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="美國《2026 年戰爭部網路戰略》深度導讀：台灣政府、軍方與企業該看懂什麼">
+<meta name="twitter:description" content="站在台灣政府、軍方與企業的角度解讀美國戰爭部（DoW）2026-12-24 公布的《2026 年網路戰略（非機密摘要）》，釐清 EO 14347 名稱、EO 14434 超級智慧用語、CEaaS 與國際法限制，附十項戰略倡議互動探索器與完整繁中譯本。">
+<meta name="twitter:image" content="https://lushinshang.github.io/dow-cyber-strategy-2026/images/og-hero.jpg">
+<meta property="og:url" content="https://lushinshang.github.io/dow-cyber-strategy-2026/">
+<style>
+:root{
+  --bg:#f9f7f4; --surface:#fffdf9; --ink:#1a1a1a; --muted:#5f5b54; --line:#e4dfd6;
+  --accent:#0f7b6c; --accent-ink:#0b5c51; --note:#f0ebe1; --code:#ece6d8; --link:#1f5f99;
+  --card:#fff6e8; --card-line:#e8c99a; --shadow:0 6px 24px rgba(40,30,10,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#1b1a18; --surface:#26241f; --ink:#ece8de; --muted:#aaa497; --line:#3a3730;
+    --accent:#4fc1ad; --accent-ink:#7fd6c6; --note:#2f2c25; --code:#33302a; --link:#8fbde8;
+    --card:#2d2820; --card-line:#5b4a30; --shadow:0 6px 24px rgba(0,0,0,.35);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+  font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:0}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:8px 14px;z-index:300}
+.skip:focus{left:8px;top:8px}
+nav.toc{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc ul{list-style:none;margin:0 auto;padding:0 16px;max-width:1120px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+  white-space:nowrap;-webkit-overflow-scrolling:touch;min-height:52px;align-items:center}
+nav.toc ul::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-block;padding:8px 12px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:14px;min-height:36px}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--note);color:var(--ink)}
+a{color:var(--link);overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.page{max-width:1120px;margin:0 auto;padding:0 20px 80px}
+header.hero{padding:56px 0 8px;text-align:center}
+.eyebrow{margin:0 0 8px;color:var(--accent-ink);font-weight:700;letter-spacing:0;font-size:14px}
+h1{margin:0 auto 14px;max-width:820px;font-size:clamp(1.7rem,1.2rem + 2vw,2.6rem);line-height:1.3;text-wrap:balance}
+.byline{margin:0 0 6px;color:var(--muted);font-size:14px}
+.video-link{margin:0 0 28px;font-size:14px}
+figure{margin:32px 0}
+figure img{display:block;width:100%;height:auto;aspect-ratio:var(--ar-d,16/9);object-fit:contain;border-radius:12px;
+  box-shadow:var(--shadow);background:var(--surface);cursor:zoom-in}
+@media (max-width:640px){figure picture img{aspect-ratio:var(--ar-m,9/16)}}
+@media (max-width:640px){figure.hero-figure picture img{max-width:300px;margin:0 auto}}
+figure.hero-figure{max-width:720px;margin-left:auto;margin-right:auto}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+p.figcap{margin:-18px auto 1.4em;text-align:center;font-size:14px;color:var(--muted)}
+figcaption{margin:10px auto 0;max-width:720px;font-size:14px;line-height:1.55;color:var(--muted);text-align:center}
+article{max-width:720px;margin:0 auto}
+article figure.section-figure{margin-left:50%;transform:translateX(-50%);width:min(860px,calc(100vw - 32px))}
+h2{margin:56px 0 12px;font-size:1.55rem;line-height:1.4;scroll-margin-top:72px;text-wrap:balance;
+  border-left:5px solid var(--accent);padding-left:14px;margin-left:-19px}
+h3{margin:36px 0 8px;font-size:1.2rem;line-height:1.45}
+p{margin:0 0 1.1em}
+ul,ol{margin:0 0 1.2em;padding-left:1.4em}
+li{margin:.35em 0}
+strong{font-weight:700}
+code{background:var(--code);padding:.1em .4em;border-radius:5px;font:0.9em ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-word}
+section.summary-card{background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:6px 22px 10px;margin:24px 0 8px;box-shadow:var(--shadow)}
+section.summary-card h2{margin:14px 0 8px;font-size:1.2rem;border-left:0;padding-left:0;margin-left:0}
+section.summary-card p{margin:0 0 .8em;font-size:16.5px}
+ol.takeaways{padding-left:1.6em}
+ol.takeaways li{margin:.8em 0;padding-left:.2em}
+ol.takeaways li::marker{color:var(--accent-ink);font-weight:700}
+ul.sources li{overflow-wrap:anywhere}
+aside.note{background:var(--note);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px;margin:0 0 1.6em;font-size:15px;color:var(--ink)}
+aside.note p,aside.note ul{margin:0 0 .6em}
+aside.note ul{padding-left:1.3em}
+figure.diagram{margin:28px 0}
+.mermaid-scroll{overflow-x:auto;max-width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;-webkit-overflow-scrolling:touch}
+.mermaid-scroll pre{margin:0;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre;color:var(--ink)}
+.mermaid-scroll svg{display:block;margin:0 auto;height:auto;max-width:100%}
+.table-scroll{overflow-x:auto;margin:0 0 1.6em;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.table-scroll table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;line-height:1.55}
+.table-scroll th,.table-scroll td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.table-scroll th{background:var(--note);font-weight:700}
+.table-scroll tr:last-child td{border-bottom:0}
+.table-scroll td.k{font-weight:600;white-space:nowrap}
+.table-scroll td.nw{white-space:nowrap}
+.table-scroll.wide{margin-left:50%;transform:translateX(-50%);width:min(1040px,calc(100vw - 32px))}
+@media (max-width:640px){.table-scroll.wide{margin-left:0;transform:none;width:auto}}
+@media (max-width:640px){
+  .table-scroll{overflow-x:visible}
+  .table-scroll table{min-width:0}
+  .table-scroll thead{position:absolute;left:-9999px}
+  .table-scroll tr,.table-scroll td{display:block}
+  .table-scroll tr{padding:10px 12px;border-bottom:1px solid var(--line)}
+  .table-scroll tr:last-child{border-bottom:0}
+  .table-scroll td{padding:2px 0;border:0}
+  .table-scroll td.k{color:var(--accent-ink);white-space:normal}
+  .table-scroll td.nw{white-space:normal}
+  .table-scroll td::before{content:attr(data-label) "：";font-weight:700;color:var(--muted);font-size:13px}
+}
+
+p.lede{margin:0 auto 10px;max-width:760px;color:var(--muted);font-size:16px;line-height:1.65}
+footer{max-width:720px;margin:64px auto 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.lightbox{display:none;position:fixed;inset:0;z-index:200;background:rgba(20,18,14,.9);align-items:center;justify-content:center;padding:24px}
+.lightbox.is-open{display:flex}
+.lightbox img{max-width:96vw;max-height:90vh;width:auto;height:auto;border-radius:8px;box-shadow:0 12px 48px rgba(0,0,0,.5);background:#fff}
+.lightbox button{position:absolute;top:14px;right:14px;min-width:44px;min-height:44px;padding:8px 14px;border:0;border-radius:999px;
+  background:#fff;color:#222;font-size:15px;cursor:pointer}
+@media (max-width:760px){
+  h2{margin-left:0;border-left:0;padding-left:0;border-top:3px solid var(--accent);padding-top:10px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .page{padding:0 16px 64px}
+  header.hero{padding-top:36px}
+  h2{font-size:1.35rem}
+  section.summary-card{padding:4px 16px 8px}
+}
+</style>
+<style data-theme>
+/* theme: briefing-dark */
+:root{--bg:#f3f5f8;--surface:#ffffff;--ink:#0f172a;--muted:#465366;--line:#d6dde8;--accent:#8a5520;--accent-ink:#74430f;--note:#eaeff6;--code:#e4eaf3;--link:#1a4f82;--card:#f7f9fc;--card-line:#cdd6e4;--shadow:0 12px 32px rgba(11,19,36,.08);--th-signal:#8a5520;--th-on-accent:#ffffff;--th-font-body:"PingFang TC","Hiragino Sans CNS","Noto Sans TC","Microsoft JhengHei",-apple-system,BlinkMacSystemFont,sans-serif;--th-font-display:"PingFang TC","Hiragino Sans CNS","Noto Sans TC","Microsoft JhengHei",-apple-system,BlinkMacSystemFont,sans-serif;--th-font-mono:ui-monospace,"SF Mono",Menlo,Monaco,Consolas,monospace;--th-radius:10px;--th-radius-card:12px;--th-radius-note:8px;--th-radius-code:5px;--th-h2-bar-w:1px;--th-h1-size:clamp(1.5rem,1.1rem + 1.9vw,2.55rem);--th-h1-weight:800;--th-h1-spacing:-0.012em;--th-h1-line:1.28;}
+@media (prefers-color-scheme: dark){:root{--bg:#090e17;--surface:#101724;--ink:#e5ecf6;--muted:#93a4bc;--line:#1d2535;--accent:#c4935a;--accent-ink:#dcb27e;--note:#121b2b;--code:#182336;--link:#7eb8ee;--card:#121a29;--card-line:#2a3446;--shadow:0 14px 38px rgba(0,0,0,.46);--th-signal:#c4935a;--th-on-accent:#090e17;}}
+.skip{color:var(--th-on-accent)}
+body{font-family:var(--th-font-body)}
+h1,h2,h3{font-family:var(--th-font-display)}
+code,.mermaid-scroll pre{font-family:var(--th-font-mono)}
+h2{margin-left:0;padding-left:0;border-left:0;border-top:1px solid var(--th-signal,var(--accent));padding-top:10px}
+@media (min-width:761px){section.summary-card h2{border-top:0;padding-top:0}}
+header.hero{text-align:left;max-width:720px;margin-left:auto;margin-right:auto}
+header.hero h1,header.hero p.lede{margin-left:0}
+h1{word-break:keep-all;overflow-wrap:anywhere;font-size:var(--th-h1-size);font-weight:var(--th-h1-weight);letter-spacing:var(--th-h1-spacing);line-height:var(--th-h1-line);}
+figure img,.mermaid-scroll,.table-scroll,.lane{border-radius:var(--th-radius)}
+section.summary-card{border-radius:var(--th-radius-card)}
+aside.note{border-radius:var(--th-radius-note)}
+code{border-radius:var(--th-radius-code)}
+</style>
+<style data-polish>
+/* 古銅簡報社論 Bronze Briefing Editorial — dow-cyber-strategy-2026 */
+
+:root {
+  color-scheme: light dark;
+  --bg: #f3f5f8;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #465366;
+  --line: #d6dde8;
+  --accent: #8a5520;
+  --accent-ink: #74430f;
+  --on-accent: #ffffff;
+  --th-signal: #8a5520;
+  --note: #eaeff6;
+  --code: #e4eaf3;
+  --link: #1a4f82;
+  --card: #f7f9fc;
+  --card-line: #cdd6e4;
+  --dg-nav: rgba(243, 245, 248, .86);
+  --dg-grid: rgba(138, 85, 32, .075);
+  --dg-grid-major: rgba(138, 85, 32, .13);
+  --dg-shadow: 0 1px 2px rgba(15, 23, 42, .06), 0 12px 32px rgba(15, 23, 42, .09);
+  --dg-control: #7a879a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #090e17;
+    --surface: #101724;
+    --ink: #e5ecf6;
+    --muted: #93a4bc;
+    --line: #1d2535;
+    --accent: #c4935a;
+    --accent-ink: #dcb27e;
+    --on-accent: #090e17;
+    --th-signal: #c4935a;
+    --note: #121b2b;
+    --code: #182336;
+    --link: #7eb8ee;
+    --card: #121a29;
+    --card-line: #2a3446;
+    --dg-nav: rgba(9, 14, 23, .86);
+    --dg-grid: rgba(196, 147, 90, .06);
+    --dg-grid-major: rgba(196, 147, 90, .11);
+    --dg-shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 14px 36px rgba(0, 0, 0, .38);
+    --dg-control: #66758d;
+  }
+}
+
+/* ---------- 版面基底 ---------- */
+
+html {
+  scroll-padding-top: 64px;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* 刊頭底紋：第一層往下淡出到底色，後兩層是水平刻度與經線 */
+body {
+  color: var(--ink);
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(to bottom, transparent 0, var(--bg) 100%),
+    repeating-linear-gradient(to bottom, var(--dg-grid-major) 0 1px, transparent 1px 24px, var(--dg-grid) 24px 25px, transparent 25px 48px, var(--dg-grid) 48px 49px, transparent 49px 72px, var(--dg-grid) 72px 73px, transparent 73px 96px),
+    repeating-linear-gradient(to right, var(--dg-grid) 0 1px, transparent 1px 96px);
+  background-size: 100% 520px;
+  background-position: 0 0;
+  background-repeat: no-repeat;
+  padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+}
+
+main a { overflow-wrap: anywhere; }
+
+main img,
+.hero-figure img { max-width: 100%; height: auto; }
+
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--accent-ink);
+  outline-offset: 2px;
+}
+
+/* ---------- 閱讀進度條 ---------- */
+
+#dg-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 50;
+  width: 100%;
+  height: 2px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  pointer-events: none;
+}
+
+/* ---------- 黏頂導覽 ---------- */
+
+nav.toc {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+  background: var(--dg-nav);
+  -webkit-backdrop-filter: blur(12px) saturate(1.2);
+  backdrop-filter: blur(12px) saturate(1.2);
+  border-bottom: 1px solid var(--line);
+}
+
+nav.toc ul {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 4px;
+  margin: 0 auto;
+  padding: 0 16px;
+  list-style: none;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+
+nav.toc ul::-webkit-scrollbar { display: none; }
+
+nav.toc li {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0;
+}
+
+nav.toc li::before,
+nav.toc li::marker { content: none; }
+
+nav.toc a {
+  display: block;
+  box-sizing: border-box;
+  height: 48px;
+  padding: 0 10px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 48px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+nav.toc a:hover { color: var(--ink); }
+
+nav.toc a:focus-visible { outline-offset: -3px; }
+
+nav.toc a.is-active {
+  border-bottom-color: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+
+/* ---------- 刊頭 ---------- */
+
+header.hero {
+  background: transparent;
+  text-align: left;
+}
+
+header.hero .eyebrow {
+  margin: 0 0 14px;
+  color: var(--accent-ink);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .04em;
+}
+
+header.hero h1 {
+  margin: 0 0 18px;
+  color: var(--ink);
+  font-size: clamp(1.85rem, 1.3rem + 2.5vw, 3.1rem);
+  font-weight: 800;
+  line-height: 1.24;
+  letter-spacing: 0;
+  text-align: left;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+header.hero .lede {
+  max-width: 42em;
+  margin: 0 0 18px;
+  color: var(--ink);
+  font-size: clamp(1.05rem, 1rem + .3vw, 1.2rem);
+  line-height: 1.8;
+  text-align: left;
+}
+
+header.hero .byline {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+  text-align: left;
+}
+
+.dg-readtime {
+  display: inline-block;
+  margin: 4px 0 4px 10px;
+  padding: 2px 12px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--accent-ink);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+figure.hero-figure img {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid var(--card-line);
+  border-radius: 4px;
+  box-shadow: var(--dg-shadow);
+}
+
+figure.section-figure img {
+  box-sizing: border-box;
+  border: 1px solid var(--card-line);
+  border-radius: 4px;
+}
+
+figure.hero-figure figcaption,
+figure.section-figure figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+  text-align: left;
+}
+
+/* ---------- 正文元件 ---------- */
+
+main h2 {
+  position: relative;
+  margin: 64px 0 20px;
+  padding: 22px 0 0;
+  border: 0;
+  border-top: 1px solid var(--card-line);
+  background: none;
+  color: var(--ink);
+  font-weight: 800;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+main h2::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 56px;
+  height: 3px;
+  margin: 0;
+  border-radius: 0;
+  background: var(--accent);
+}
+
+aside.note {
+  margin: 28px 0;
+  padding: 18px 22px;
+  border: 0;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 4px 4px 0;
+  background: var(--note);
+  color: var(--ink);
+  line-height: 1.8;
+}
+
+aside.note > :first-child { margin-top: 0; }
+aside.note > :last-child { margin-bottom: 0; }
+aside.note strong { color: var(--accent-ink); }
+
+section.summary-card {
+  margin: 32px 0;
+  padding: 26px 28px;
+  border: 1px solid var(--card-line);
+  border-top: 3px solid var(--accent);
+  border-radius: 4px;
+  background: var(--surface);
+  box-shadow: var(--dg-shadow);
+  color: var(--ink);
+}
+
+section.summary-card > :first-child { margin-top: 0; }
+section.summary-card > :last-child { margin-bottom: 0; }
+
+section.summary-card h2 {
+  padding-top: 0;
+  border-top: 0;
+}
+
+section.summary-card h2::before { content: none; }
+
+/* 由 extra.js 依段落開頭文字判定：實線＝官方明寫，虛線＝摘要留白 */
+section.summary-card .dg-stated,
+section.summary-card .dg-blank {
+  margin: 10px 0;
+  padding: 10px 14px;
+  border-radius: 3px;
+  list-style: none;
+}
+
+section.summary-card .dg-stated {
+  border: 1px solid var(--accent);
+  background: var(--card);
+}
+
+section.summary-card .dg-blank {
+  border: 1px dashed var(--dg-control);
+  background: var(--note);
+}
+
+/* ---------- 表格 ---------- */
+
+.table-scroll {
+  max-width: 100%;
+  margin: 28px 0;
+  overflow-x: auto;
+  border: 1px solid var(--card-line);
+  border-radius: 4px;
+  background: var(--surface);
+}
+
+.table-scroll table {
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.table-scroll th,
+.table-scroll td {
+  padding: 12px 16px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  text-align: left;
+  vertical-align: top;
+}
+
+.table-scroll thead th {
+  border-bottom: 2px solid var(--th-signal);
+  background: var(--note);
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+
+.table-scroll tbody tr:last-child > * { border-bottom: 0; }
+.table-scroll td.k { font-weight: 700; }
+.table-scroll td.nw { white-space: nowrap; }
+
+@media (max-width: 720px) {
+  .table-scroll {
+    overflow: visible;
+    border: 0;
+    background: none;
+  }
+
+  .table-scroll table,
+  .table-scroll tbody,
+  .table-scroll tr,
+  .table-scroll td,
+  .table-scroll tbody th {
+    display: block;
+    box-sizing: border-box;
+    width: auto;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .table-scroll thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .table-scroll tr {
+    margin: 0 0 14px;
+    border: 1px solid var(--card-line);
+    border-top: 2px solid var(--th-signal);
+    border-radius: 4px;
+    background: var(--surface);
+  }
+
+  .table-scroll td,
+  .table-scroll td.nw,
+  .table-scroll tbody th {
+    padding: 10px 14px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .table-scroll tbody tr:last-child > :not(:last-child) { border-bottom: 1px solid var(--line); }
+  .table-scroll tr > :last-child { border-bottom: 0; }
+  .table-scroll td.k { background: var(--note); }
+
+  .table-scroll td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    float: none;
+    width: auto;
+    margin: 0 0 2px;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+  }
+}
+
+/* ---------- 來源與頁尾 ---------- */
+
+ul.sources {
+  padding-left: 1.2em;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+ul.sources li { margin: 8px 0; overflow-wrap: anywhere; }
+ul.sources li::marker { color: var(--accent); }
+ul.sources a { color: var(--link); }
+
+footer {
+  border-top: 1px solid var(--card-line);
+  color: var(--muted);
+}
+
+.lightbox { z-index: 1000; }
+
+/* ---------- 浮動跳轉列 ---------- */
+
+#dg-fab {
+  position: fixed;
+  right: 20px;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  z-index: 30;
+  display: flex;
+  box-sizing: border-box;
+  max-width: calc(100vw - 32px);
+  padding: 4px;
+  border: 1px solid var(--dg-control);
+  border-radius: 999px;
+  background: var(--surface);
+  box-shadow: var(--dg-shadow);
+}
+
+#dg-fab[hidden] { display: none; }
+
+#dg-fab button {
+  min-height: 40px;
+  margin: 0;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: none;
+}
+
+#dg-fab button:hover { background: var(--note); color: var(--accent-ink); }
+
+@media (max-width: 720px) {
+  #dg-fab {
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+/* ---------- 互動探索器 ---------- */
+
+#action-explorer {
+  container-type: inline-size;
+  box-sizing: border-box;
+  margin: 32px 0 40px;
+  padding: 24px;
+  border: 1px solid var(--card-line);
+  border-top: 3px solid var(--accent);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.7;
+  text-align: left;
+}
+
+#action-explorer *,
+#action-explorer *::before { box-sizing: border-box; }
+
+#action-explorer [hidden] { display: none !important; }
+
+#action-explorer .ax-title {
+  margin: 0 0 4px;
+  padding: 0;
+  border: 0;
+  color: var(--ink);
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.45;
+}
+
+#action-explorer p { margin: 0; }
+
+#action-explorer .ax-note {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+#action-explorer .ax-filters {
+  display: grid;
+  gap: 14px;
+  margin: 20px 0 0;
+}
+
+#action-explorer .ax-label {
+  margin: 0 0 6px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+#action-explorer .ax-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#action-explorer button {
+  min-height: 40px;
+  margin: 0;
+  padding: 6px 14px;
+  border: 1px solid var(--dg-control);
+  border-radius: 4px;
+  background: var(--surface);
+  box-shadow: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: none;
+}
+
+#action-explorer button:hover { border-color: var(--accent); color: var(--accent-ink); }
+
+#action-explorer button[aria-pressed="true"],
+#action-explorer button[aria-pressed="true"]:hover {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+#action-explorer .ax-pillars {
+  gap: 0;
+  border-bottom: 1px solid var(--card-line);
+}
+
+#action-explorer .ax-pillars button {
+  min-height: 44px;
+  margin-bottom: -1px;
+  border-color: transparent;
+  border-radius: 4px 4px 0 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+#action-explorer .ax-focus button { border-radius: 999px; }
+
+#action-explorer .ax-count {
+  margin-left: 6px;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+#action-explorer .ax-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  margin: 20px 0 16px;
+  padding: 14px 0 0;
+  border-top: 1px solid var(--line);
+}
+
+#action-explorer .ax-status { flex: 1 1 240px; min-width: 0; }
+#action-explorer .ax-summary { font-weight: 700; }
+
+#action-explorer .ax-read {
+  color: var(--muted);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+#action-explorer .ax-track {
+  height: 4px;
+  max-width: 260px;
+  margin-top: 6px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--card-line);
+}
+
+#action-explorer .ax-fill {
+  height: 100%;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}
+
+#action-explorer .ax-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 16px;
+}
+
+#action-explorer .ax-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid var(--card-line);
+  border-radius: 4px;
+  background: var(--card);
+}
+
+#action-explorer .ax-card.is-read { border-color: var(--accent); }
+
+#action-explorer .ax-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+#action-explorer .ax-num {
+  flex: 0 0 auto;
+  min-width: 26px;
+  color: var(--accent-ink);
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+}
+
+#action-explorer .ax-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+#action-explorer .ax-tags { color: var(--muted); font-size: 14px; }
+
+#action-explorer .ax-stated,
+#action-explorer .ax-blank {
+  padding: 10px 12px;
+  border-radius: 3px;
+  overflow-wrap: anywhere;
+}
+
+#action-explorer .ax-stated {
+  border: 1px solid var(--accent);
+  background: var(--surface);
+}
+
+#action-explorer .ax-blank {
+  border: 1px dashed var(--dg-control);
+  background: var(--note);
+}
+
+#action-explorer .ax-kind {
+  margin-bottom: 2px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+#action-explorer .ax-stated .ax-kind { color: var(--accent-ink); }
+#action-explorer .ax-blank .ax-kind { color: var(--muted); }
+#action-explorer .ax-key { color: var(--muted); font-size: 14px; }
+
+#action-explorer .ax-mark { align-self: flex-start; margin-top: auto; }
+#action-explorer .ax-mark::before { content: "○"; margin-right: 6px; }
+#action-explorer .ax-mark[aria-pressed="true"]::before { content: "✓"; }
+
+#action-explorer .ax-empty {
+  padding: 24px 18px;
+  border: 1px dashed var(--dg-control);
+  border-radius: 4px;
+  background: var(--note);
+}
+
+#action-explorer .ax-foot {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+/* 精簡清單 */
+#action-explorer .ax-grid.is-list {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  border-top: 1px solid var(--card-line);
+}
+
+#action-explorer .is-list .ax-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px 14px;
+  padding: 12px 4px;
+  border: 0;
+  border-bottom: 1px solid var(--card-line);
+  border-radius: 0;
+  background: transparent;
+}
+
+#action-explorer .is-list .ax-head { grid-column: 1; grid-row: 1; }
+#action-explorer .is-list .ax-mark { grid-column: 2; grid-row: 1; margin: 0; }
+#action-explorer .is-list .ax-num { font-size: 16px; line-height: 1.5; }
+#action-explorer .is-list .ax-name { font-size: 16px; }
+#action-explorer .is-list .ax-tags,
+#action-explorer .is-list .ax-key { display: none; }
+
+#action-explorer .is-list .ax-stated,
+#action-explorer .is-list .ax-blank {
+  grid-column: 1 / -1;
+  padding: 0 0 0 10px;
+  border-width: 0 0 0 2px;
+  border-radius: 0;
+  background: transparent;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@container (min-width: 620px) {
+  #action-explorer .is-list .ax-card { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; }
+  #action-explorer .is-list .ax-head { grid-column: 1 / 3; }
+  #action-explorer .is-list .ax-mark { grid-column: 3; }
+  #action-explorer .is-list .ax-stated { grid-column: 1; }
+  #action-explorer .is-list .ax-blank { grid-column: 2 / -1; }
+}
+
+@media (max-width: 720px) {
+  main h2 { margin-top: 48px; }
+  aside.note { padding: 16px; }
+  section.summary-card { padding: 20px 16px; }
+  #action-explorer { padding: 18px 14px; }
+
+  #action-explorer .ax-pillars {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    border-bottom: 0;
+  }
+
+  #action-explorer .ax-pillars button {
+    margin: 0;
+    border-color: var(--dg-control);
+    border-radius: 4px;
+  }
+
+  #action-explorer button { min-height: 44px; }
+}
+
+/* ---------- 捲動顯影（class 只由 extra.js 加上，無 JS 時內容照常可見） ---------- */
+
+.dg-anim { transition: opacity .45s ease-out, transform .45s ease-out; }
+.dg-pre { opacity: 0; transform: translateY(12px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .dg-anim { transition: none; }
+  .dg-pre { opacity: 1; transform: none; }
+}
+
+@media print {
+  body { background: none; padding-bottom: 0; }
+  #dg-progress, #dg-fab, nav.toc, .ax-filters, .ax-bar, .ax-mark { display: none !important; }
+  .dg-pre { opacity: 1; transform: none; }
+  #action-explorer .ax-card { break-inside: avoid; }
+}
+
+/* 防止 CJK 標題在數字年份後斷行（例如 2026 / 年） */
+header.hero h1 { word-break: normal; }
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<nav class="toc" aria-label="章節導覽"><ul><li><a href="#sec-1" title="開場：企業被找進網路戰，然後呢？">開場</a></li><li><a href="#sec-2" title="先抓重點：五分鐘版">重點</a></li><li><a href="#sec-3" title="一、官方原件：先看文件從哪裡來">原件</a></li><li><a href="#sec-4" title="二、戰略轉向：跟 2023 年版比，改了什麼">轉向</a></li><li><a href="#sec-5" title="三、超級智慧：一個行政用語，兩種安全問題">SI實戰</a></li><li><a href="#sec-6" title="四、CEaaS 與公私協力：業者可以做到哪裡">CEaaS</a></li><li><a href="#sec-7" title="五、主動對抗、國際法與盟友：兩句話要一起讀">主動對抗</a></li><li><a href="#sec-8" title="六、十項戰略行動計畫">行動計畫</a></li><li><a href="#sec-9" title="七、資安風險與台灣三類讀者">資安透鏡</a></li><li><a href="#sec-10" title="八、外部回應：各大媒體與分析者怎麼看">外部查證</a></li><li><a href="#sec-11" title="九、結論：回到三個問題">結論</a></li><li><a href="#sec-12" title="製作說明">製作說明</a></li><li><a href="#sec-13" title="來源清單">來源</a></li></ul></nav>
+<div class="page">
+<header class="hero">
+<p class="eyebrow">深度導讀｜政策與資安</p>
+<h1>美國《2026 年戰爭部網路戰略》深度導讀：台灣政府、軍方與企業該看懂什麼</h1>
+<p class="lede">官方 15 頁非機密摘要解讀——超級智慧（SI）用語、CEaaS 私部門邊界、一份行動計畫（十項倡議）與三類讀者的行動重點</p>
+<p class="byline">整理：2026-12-25　資料截至 2026-12-25</p>
+</header>
+<main id="main"><article>
+<figure class="hero-figure"><img src="images/hero-16x9.svg" alt="古銅簡報社論主視覺：從單一被動防禦盾牆演化為全域整合、超級智慧人機協同與公私協力節點的戰略幾何插畫" width="1200" height="675" loading="eager" style="--ar-d:1200/675" tabindex="0" role="button" aria-label="放大圖片：古銅簡報社論主視覺：從單一被動防禦盾牆演化為全域整合、超級智慧人機協同與公私協力節點的戰略幾何插畫"><figcaption>古銅簡報社論主視覺：從單一被動防禦盾牆演化為全域整合、超級智慧人機協同與公私協力節點的戰略幾何插畫</figcaption></figure>
+<aside class="note"><p>本導讀的分析與撰稿由 AI 模型完成，未經人工逐句校稿。想讀 15 頁官方非機密摘要的完整譯文，請開<a href="translation-zh.html">全文繁中譯本</a>。</p></aside>
+<h2 id="sec-1">開場：企業被找進網路戰，然後呢？</h2>
+<p>2026 年 12 月 24 日，美國戰爭部（Department of War，DoW）公開了<a href="https://media.defense.gov/2026/Dec/24/2004050210/-1/-1/1/2026-CYBER-STRATEGY-UNCLASSIFIED-SUMMARY.PDF" target="_blank" rel="noopener noreferrer">《2026 年網路戰略》非機密摘要</a>，附上部長 Pete Hegseth 在 11 月 20 日簽署的備忘錄。</p>
+<p>新聞多半抓兩件事：「超級智慧」上戰場，民間公司幫軍方打網路戰。都有根據，但只看標題很容易推得太遠。一家資安公司接了任務，誰決定目標？AI 判斷錯了，誰能喊停？台灣在第一島鏈上，算不算被點名？</p>
+<p>這份摘要回答了一部分，也留下不少空白。</p>
+<aside class="note"><p>重點：文件把<strong>速度、規模與外部夥伴</strong>寫得很清楚，<strong>誰核准、誰負責、出錯怎麼停</strong>則少有交代。它是機密戰略的摘要，空白代表公開版沒說，不代表內部沒有規範。</p></aside>
+<h2 id="sec-2">先抓重點：五分鐘版</h2>
+<p><strong><code>3</code> 項優先事項 ｜ <code>10</code> 項戰略倡議（收於一份行動計畫）｜ <code>1</code> 個點名對手（中國）</strong></p>
+<ul><li>威脅判斷很急（p. 2）：對手正在竊取機密與智慧財產、為破壞性攻擊預先部署，自動化更讓攻擊時程壓縮。</li><li>CEaaS（網路作戰效果即服務）擬讓<strong>美國私部門</strong>在 DoW 指揮與監督下交付任務成果。它不是一般企業的反擊許可。</li><li>SI 是行政命令規定用來稱呼 AI 的詞，不能當成技術突破的證據。</li><li><strong>台灣</strong>沒有出現在文件裡。文件寫的是<strong>美國本土防衛、第一島鏈拒止防禦與嚇阻中國</strong>。</li></ul>
+<h2 id="sec-3">一、官方原件：先看文件從哪裡來</h2>
+<p>15 頁 PDF 包含封面、空白頁、部長備忘錄、編號 1 至 8 頁的正文與行動計畫。</p>
+<figure class="section-figure"><img src="images/orig-pdf-cover.jpg" alt="美國戰爭部 2026 年網路戰略非機密摘要官方封面" width="1105" height="1430" loading="lazy" style="--ar-d:1105/1430" tabindex="0" role="button" aria-label="放大圖片：美國戰爭部 2026 年網路戰略非機密摘要官方封面"><figcaption>美國戰爭部 2026 年網路戰略非機密摘要官方封面</figcaption></figure>
+<p>先處理名稱。2025 年 9 月的 <a href="https://www.whitehouse.gov/wp-content/uploads/2025/09/eo-14347.pdf" target="_blank" rel="noopener noreferrer">EO 14347</a> 授權 Department of War 作為<strong>第二名稱</strong>；收錄至 2026 年 12 月 2 日法律的 <a href="https://uscode.house.gov/us/usc/119-154/t10/s111/" target="_blank" rel="noopener noreferrer">10 U.S.C. §111</a> 仍寫 Department of Defense。所以你會看到有些媒體照舊寫國防部，兩種寫法指同一個機關。</p>
+<p>備忘錄的語氣很重：不再維持「防禦性蹲姿」，不再用行動次數衡量成功，也不再讓零散的組織方式分散網路戰士。部長要求立即執行。</p>
+<figure class="section-figure"><img src="images/orig-hegseth-memo.jpg" alt="戰爭部長 Pete Hegseth 於 2026 年 11 月 20 日簽署的網路戰略備忘錄" width="1105" height="1430" loading="lazy" style="--ar-d:1105/1430" tabindex="0" role="button" aria-label="放大圖片：戰爭部長 Pete Hegseth 於 2026 年 11 月 20 日簽署的網路戰略備忘錄"><figcaption>戰爭部長 Pete Hegseth 於 2026 年 11 月 20 日簽署的網路戰略備忘錄</figcaption></figure>
+<p>正文說明它對齊三份上位文件：<a href="https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf" target="_blank" rel="noopener noreferrer">2025 年國家安全戰略（NSS）</a>、今年 3 月的<a href="https://www.whitehouse.gov/wp-content/uploads/2026/03/President-Trumps-Cyber-Strategy-for-America.pdf" target="_blank" rel="noopener noreferrer">白宮網路戰略</a>，以及 1 月的 <a href="https://media.defense.gov/2026/Jan/23/2003864773/-1/-1/0/2026-NATIONAL-DEFENSESTRATEGY.PDF" target="_blank" rel="noopener noreferrer">2026 年國家國防戰略（NDS）</a>。</p>
+<p>資源怎麼排（p. 2、5），主要跟著 NDS 走：DoW 把主力集中在<strong>美國本土防衛與第一島鏈拒止防禦</strong>；其他威脅仍存在，交由盟友與夥伴、美國其他部會與產業界分擔，DoW 只提供「關鍵但有限（<em>critical but limited</em>）」的支援。這是理解後續為何談 HFO 投資報酬與拉進私部門的關鍵。</p>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-policy-chain-zh-mobile.svg"><img src="images/fig-policy-chain-zh.svg" alt="上位政策脈絡圖：2025 NSS 到 2026 NDS 與 2026 白宮網路戰略，再到 2026 DoW 網路戰略與十項行動計畫" width="1200" height="560" loading="lazy" style="--ar-d:1200/560;--ar-m:720/1120" tabindex="0" role="button" aria-label="放大圖片：上位政策脈絡圖：2025 NSS 到 2026 NDS 與 2026 白宮網路戰略，再到 2026 DoW 網路戰略與十項行動計畫"></picture><figcaption>上位政策脈絡圖：2025 NSS 到 2026 NDS 與 2026 白宮網路戰略，再到 2026 DoW 網路戰略與十項行動計畫</figcaption></figure>
+<h2 id="sec-4">二、戰略轉向：跟 2023 年版比，改了什麼</h2>
+<p>「從防守轉成進攻」講得太快。<a href="https://media.defense.gov/2023/Sep/12/2003299076/-1/-1/1/2023_DOD_Cyber_Strategy_Summary.PDF" target="_blank" rel="noopener noreferrer">2023 年版摘要</a>早就有前沿防禦（defend forward），也談到聯合作戰的攻防選項。部長批評的「蹲姿」是他對過去的評價。</p>
+<p>真正變重的是幾項權重。網路能力要更早進作戰計畫，AI 從研究與負責任採用走向任務部署，業者從以情資分享為主擴大到交付任務成果，考核改看<strong>戰略效果</strong>。</p>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-shift-2023-2026-zh-mobile.svg"><img src="images/fig-shift-2023-2026-zh.svg" alt="2023 與 2026 網路戰略對照圖：AI 定位、防禦姿態、私部門角色與衡量指標的轉向" width="1200" height="580" loading="lazy" style="--ar-d:1200/580;--ar-m:720/1140" tabindex="0" role="button" aria-label="放大圖片：2023 與 2026 網路戰略對照圖：AI 定位、防禦姿態、私部門角色與衡量指標的轉向"></picture><figcaption>2023 與 2026 網路戰略對照圖：AI 定位、防禦姿態、私部門角色與衡量指標的轉向</figcaption></figure>
+<p>組織面的主軸是 CYBERCOM 2.0，也就是修訂版的網路兵力產生模式。它重視長期專業養成與技術專精，網路司令部繼續發展類似軍種的組訓裝權責，各軍種也要把網路人才編進自己的作戰單位。成績不再看員額多寡。文件<strong>沒有宣布成立獨立網路軍種</strong>。</p>
+<h2 id="sec-5">三、超級智慧：一個行政用語，兩種安全問題</h2>
+<p>2026 年 9 月 29 日的 <a href="https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/" target="_blank" rel="noopener noreferrer">EO 14434</a> 要求行政機關在法律允許範圍內，用 Super Intelligence（SI）取代 Artificial Intelligence。定義仍連到既有的 15 U.S.C. §9401(3)，也就是原本的 AI 定義。看到 SI，<strong>不能推論美軍已有 AGI 或超越人類的系統</strong>。</p>
+<p>換了名字，政策內容仍然有分量。文件說前沿模型正在改變網路戰的樣貌（<em>character</em>），讓<strong>更多威脅行為者</strong>能以網路為武器、漏洞利用更自動化、攻擊時間軸被壓短（p. 1–2）。整體要求可以濃縮成三個動詞：<strong>運用</strong>（機器速度決策、人機協同與代理型防禦）、<strong>保護</strong>（模型、資料、算力與基礎設施防竊取、操弄、弱化或複製），以及<strong>拒止</strong>（阻止對手把自身前沿模型投入對付美國本土與聯合部隊，p. 2、7；公開版未說明拒止手段）。</p>
+<p>這裡有兩件容易混在一起的事。即使模型權重受到嚴密保護，仍不能保證模型決策正確；一個沒被偷的模型，照樣可能隔離錯主機、停掉不該停的帳號。</p>
+<aside class="note"><p>重點：<strong>保護模型不被偷，和確保模型不做錯，是兩套控制。</strong> 公開版對前者寫得多，對代理型系統的核准位置、評測與中止機制沒有細述。</p></aside>
+<h2 id="sec-6">四、CEaaS 與公私協力：業者可以做到哪裡</h2>
+<p>文件鎖定的對象是<strong>美國私部門</strong>（<em>American industry</em>，p. 3–4）。過去主要依賴承包商人力增援與客製化能力採購，CEaaS 則是<strong>擬開創（<em>pioneering</em>）的概念</strong>，想改由業者在 DoW 指揮與監督下交付任務就緒的成果與服務（p. 4）。文件另一段談更廣的合作：即時情資分享、威脅獵捕、主動防禦、瓦解對手，以及業者在自家服務條款內能動用的手段。</p>
+<p>根據 <a href="https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/" target="_blank" rel="noopener noreferrer">Defense One</a> 與 <a href="https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/" target="_blank" rel="noopener noreferrer">Breaking Defense</a> 的報導，網路政策助理部長 Katherine Sutton 說明，任務目標由軍方決定、廠商要先通過資格審查、行動受政府監督；她也<strong>排除無限制的民間反擊</strong>與私掠許可式的授權。這是官員受訪說明，摘要本身沒有這麼細。</p>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-ceaas-ai-boundary-zh-mobile.svg"><img src="images/fig-ceaas-ai-boundary-zh.svg" alt="CEaaS 與 SI 協作治理邊界圖：民間夥伴、軍方指揮監督、SI 模型與聯合部隊，以及公開摘要未說明的治理問題" width="1200" height="580" loading="lazy" style="--ar-d:1200/580;--ar-m:720/1140" tabindex="0" role="button" aria-label="放大圖片：CEaaS 與 SI 協作治理邊界圖：民間夥伴、軍方指揮監督、SI 模型與聯合部隊，以及公開摘要未說明的治理問題"></picture><figcaption>CEaaS 與 SI 協作治理邊界圖：民間夥伴、軍方指揮監督、SI 模型與聯合部隊，以及公開摘要未說明的治理問題</figcaption></figure>
+<p>依本文整理，「民間參與」底下至少有三種行為，風險差很多：</p>
+<ul><li>在自家平台執行服務條款，例如停掉惡意帳號。爭點是判斷標準與申訴。</li><li>在自家或客戶網路獵捕威脅。爭點是同意範圍與資料用途。</li><li>對第三方系統產生效果。這會碰到國家授權、主權、歸因與衝突升級。</li></ul>
+<p>人身風險也要算進去。<a href="https://blogs.icrc.org/law-and-policy/2025/11/04/from-hackers-to-tech-companies-ihl-and-the-involvement-of-civilians-in-ict-activities-in-armed-conflict/" target="_blank" rel="noopener noreferrer">紅十字國際委員會（ICRC）2025 年的專文</a>指出，平民在直接參與敵對行動期間，可能失去免受直接攻擊的保護，要個案判斷。受政府委託不會讓員工自動變成戰鬥員，但工作內容確實會影響法律地位。<a href="https://www.lawfaremedia.org/article/white-house-unveils-program-to-authorize-private-sector-cyber-surveillance-and-disruption-operations" target="_blank" rel="noopener noreferrer">Lawfare</a> 分析白宮 8 月另一項民間網路行動計畫時，也提醒企業評估外國法律責任、保險與授權的實際保障。那套計畫和 CEaaS 的授權依據不同，但企業要問的問題很像。</p>
+<h2 id="sec-7">五、主動對抗、國際法與盟友：兩句話要一起讀</h2>
+<p>原文一句說，要在對手突破美方網路與系統<strong>之前</strong>偵測、對抗並擊敗他們（<em>before they breach our networks and systems</em>）。另一句說，行動要始終在<strong>適用的國際法與政策限制</strong>之內（<em>applicable international law and policy limitations</em>）。</p>
+<p>只引第一句，會讀成全面先制攻擊；只引第二句，又看不出它想擺脫風險規避的力道。原文其實明言單靠防禦不夠，需以情報支撐「量身設計的攻勢行動（<em>tailored offensive efforts</em>）」並提升先發制衡（<em>preempt adversaries</em>）的能力（p. 5）；但具體目標、網外範圍與授權程序，公開版沒有劃線。</p>
+<p>夥伴合作分兩層（p. 5–6）。一是與高能力盟友深度協調資源與權限；二是針對更廣泛盟友與夥伴的 Hunt Forward Operations（HFO，前瞻獵捕），用來識別弱點並直接貢獻美國國安需求。新版要依既定標準與<strong>預期投資報酬</strong>排序，<strong>優先</strong>對「模範盟友」提供關鍵而有限的支援，並尋找讓私部門協助可持續修復的機會；拿不出可衡量成果的<strong>整體網路交往（<em>cyber engagements</em>）</strong>則會調降優先序。這裡的報酬指美國國安效益，文件沒有說盟友要付多少錢，也沒公布門檻或名單。</p>
+<p>另一條線是國防關鍵基礎設施（DCI）。文件要求<strong>在可行範圍內（<em>where feasible</em>）</strong>降低對脆弱外部系統的依賴，避不開的就演練在攻擊或中斷下運作（p. 4）。想像主要雲端斷線的第一個小時：誰知道手動程序在哪裡？這就是「降級環境」要考的事。</p>
+<h2 id="sec-8">六、十項戰略行動計畫</h2>
+<p>原文第 8 頁是一份行動計畫，底下包含十項戰略倡議（Strategic Initiatives）。其中<strong>第 2 項把西半球納入網路整合防禦</strong>，<strong>第 5 項明確要求統一針對中國的網路與情資工作</strong>。下面探索器可依三大優先事項與焦點分類篩選（分類為本文整理，原文未標示）；卡片裡的「公開版留白」為本文觀察。另有兩處要分清楚：第 8 項談私部門關係，沒有寫出 CEaaS 這個詞；第 9 項談負擔分攤，<strong>HFO 的條件則寫在正文</strong>。</p>
+<h3>公開版沒交代的五件事</h3>
+<p>這份摘要自稱有「詳細路線圖（<em>detailed roadmap</em>）」，但公開版只列出十項簡述。以下內容<strong>可能載於機密版，不能據此判斷 DoW 沒有規範</strong>：</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表格（可左右捲動）"><table><thead><tr><th scope="col">留白項目</th><th scope="col">公開摘要沒寫什麼</th><th scope="col">值得追蹤的後續訊號</th></tr></thead><tbody><tr><td class="k" data-label="留白項目"><strong>預算與時程</strong></td><td data-label="公開摘要沒寫什麼">十項倡議均未列經費規模、完成期限或里程碑</td><td data-label="值得追蹤的後續訊號">國防授權法、預算書與採購公告</td></tr><tr><td class="k" data-label="留白項目"><strong>衡量方法</strong></td><td data-label="公開摘要沒寫什麼">強調以成果取代行動次數與員額，未定義任何 KPI</td><td data-label="值得追蹤的後續訊號">戰略成效報告與國會聽證說法</td></tr><tr><td class="k" data-label="留白項目"><strong>攻勢授權與中止</strong></td><td data-label="公開摘要沒寫什麼">談先發制衡並遵守國際法，未寫觸發門檻、核准層級與中止權</td><td data-label="值得追蹤的後續訊號">交戰規則與法規說明</td></tr><tr><td class="k" data-label="留白項目"><strong>民間責任與報復</strong></td><td data-label="公開摘要沒寫什麼">提議由業者交付任務成果，未提法律責任與遭報復保護</td><td data-label="值得追蹤的後續訊號">CEaaS 試點合約與保險條款</td></tr><tr><td class="k" data-label="留白項目"><strong>模範盟友標準</strong></td><td data-label="公開摘要沒寫什麼">點名投資報酬與可衡量成果，未公開篩選準則或名單</td><td data-label="值得追蹤的後續訊號">HFO 合作對象與修復分工</td></tr></tbody></table></div>
+<h2 id="sec-9">七、資安風險與台灣三類讀者</h2>
+<p>先把邊界講清楚。原文提到第一島鏈，<strong>沒有提到台灣</strong>，不是對台承諾，也<strong>不是鼓勵民間自行反擊</strong>。2025 年 NSS 有談台灣，日本<a href="https://www.risktaisaku.com/articles/370687327992" target="_blank" rel="noopener noreferrer">時事通信社</a>解釋第一島鏈時也把台灣列入範圍，但那是上位文件與媒體的脈絡，不能寫成這份摘要的內容。</p>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-taiwan-three-lenses-zh-mobile.svg"><img src="images/fig-taiwan-three-lenses-zh.svg" alt="站在台灣看這份戰略：政府、軍方、企業三類讀者的行動重點" width="1200" height="560" loading="lazy" style="--ar-d:1200/560;--ar-m:720/1120" tabindex="0" role="button" aria-label="放大圖片：站在台灣看這份戰略：政府、軍方、企業三類讀者的行動重點"></picture><figcaption>站在台灣看這份戰略：政府、軍方、企業三類讀者的行動重點</figcaption></figure>
+<p>以下是本文建議，指標也是本文提的，美方沒有公布 HFO 評分表。</p>
+<h3>給台灣政府與資安主管機關</h3>
+<p>若未來合作要看可衡量成果，現在就能開始累積。</p>
+<ul><li>盤點必要服務與彼此的相依：電力、通訊、雲端、海纜。</li><li>記錄高風險漏洞的修復時間與複驗結果。</li><li>設計不必交出原始個資也能分享的情資格式。</li><li>演練沒有外援時，自己能獵捕與復原到什麼程度。</li></ul>
+<p>數位發展部資通安全署今年 9 月提出的<a href="https://moda.gov.tw/ACS/press/news/press/20572" target="_blank" rel="noopener noreferrer">先進 AI 資安風險政策</a>已有加速防禦、供應鏈安全與自主 AI 防禦等方向，可以接著往下做。不可推論台灣已被列為模範盟友。</p>
+<h3>給國軍與國防資安單位</h3>
+<p>檢驗網路防禦，可以看任務在系統受損時還做不做得下去。</p>
+<ul><li>主要通訊異常時，指揮與後勤有沒有替代路徑，多久能切換。</li><li>把網路遭攻擊的情境放進各軍種聯合演訓，而非單獨的資安考核。</li><li>AI 決策輔助要能驗證、追溯，並讓人員有時間和權限否決。</li><li>對外部雲端與供應商依賴逐項列出，挑最關鍵的實際斷線演練。</li></ul>
+<p><a href="https://indsr.org.tw/respublicationcon?pid=5595&amp;resid=3022&amp;uid=13" target="_blank" rel="noopener noreferrer">INDSR 杜貞儀 2025 年的研究</a>談阻退性嚇阻與網路韌性，也討論了 Hunt Forward 的政治、整合與升級限制，值得搭配閱讀。不可推論美國承諾替台灣發動網路行動。</p>
+<h3>給台灣企業與關鍵基礎設施團隊</h3>
+<p>CEaaS 沒有宣布台灣廠商的資格或商機。能先準備的是任何嚴格客戶都會問的東西。</p>
+<ul><li>列出三項最重要的服務，各自依賴哪些帳號、供應商與資料。</li><li>管理帳號啟用抗釣魚 MFA，另留受控的緊急帳號。</li><li>保留離線或不可竄改備份，定期實際還原。</li><li>AI 代理分級授權：讀取建議與隔離自家端點設不同核准門檻；<strong>任何越出自家網路邊界的動作預設封鎖</strong>，交由有權機關處理。</li></ul>
+<p>資安署 5 月修訂的<a href="https://moda.gov.tw/ACS/press/news/press/19708" target="_blank" rel="noopener noreferrer">《關鍵資訊基礎設施資安防護建議》</a>涵蓋控制系統、老舊設備補償控制，以及設施方、系統包商與零件供應商的分工。自家網路以外的系統，交給有權機關處理。</p>
+<h3>風險檢查表</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表格（可左右捲動）"><table><thead><tr><th scope="col">風險</th><th scope="col">要問的問題</th><th scope="col">先做什麼</th></tr></thead><tbody><tr><td class="k" data-label="風險">業者成為報復目標</td><td data-label="要問的問題">任務環境和一般商業服務分開了嗎？</td><td data-label="先做什麼">專用帳號、短效憑證</td></tr><tr><td class="k" data-label="風險">AI 代理誤動作</td><td data-label="要問的問題">誰能停？停了能回復嗎？</td><td data-label="先做什麼">分級核准、完整紀錄</td></tr><tr><td class="nw" data-label="風險">歸因錯誤波及第三方</td><td data-label="要問的問題">來源位址是否等於行為者？</td><td data-label="先做什麼">多方佐證、限定範圍</td></tr><tr><td class="k" data-label="風險">單一供應商中斷</td><td data-label="要問的問題">手動程序最近何時演練過？</td><td data-label="先做什麼">桌上演練與還原測試</td></tr></tbody></table></div>
+<h2 id="sec-10">八、外部回應：各大媒體與分析者怎麼看</h2>
+<p>文件剛公開，以下是第一波反應。</p>
+<h3>直接報導</h3>
+<p>各家焦點很不一樣。《紐約時報》關心民間承包商涉入攻勢行動、簡化授權的非預期後果，以及進攻擴張與部分政府資安單位縮編的落差（<a href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html" target="_blank" rel="noopener noreferrer">原文</a>，本次讀的是<a href="https://gvwire.com/2026/12/24/pentagon-seeks-bigger-role-for-industry-in-military-cyber-operations/" target="_blank" rel="noopener noreferrer">具署名的轉載</a>）。Bloomberg 從採購與產業角度看，也注意到摘要沒提俄羅斯、伊朗、北韓（<a href="https://www.bloomberg.com/news/articles/2026-12-24/new-pentagon-cyber-strategy-calls-for-closer-private-sector-ties" target="_blank" rel="noopener noreferrer">原文</a>，核對用<a href="https://www.arcamax.com/currentnews/newsheadlines/s-4372000" target="_blank" rel="noopener noreferrer">轉載</a>）。</p>
+<p><a href="https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/" target="_blank" rel="noopener noreferrer">Breaking Defense</a> 看的是網路進入戰役規劃、運用既有法定權限；<a href="https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/" target="_blank" rel="noopener noreferrer">DefenseScoop</a> 說明 SI 就是本屆政府對 AI 的稱呼。<a href="https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/" target="_blank" rel="noopener noreferrer">Defense One</a> 與 <a href="https://www.nextgov.com/cybersecurity/2026/12/pentagon-firms-cyber-operations-strategy/417985/?oref=ng-category-lander-top-story" target="_blank" rel="noopener noreferrer">Nextgov/FCW</a> 是<strong>同一篇共同採訪，只能算一份</strong>。<a href="https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking" target="_blank" rel="noopener noreferrer">The Record</a> 強調衝突升級與監督細節不足，但把行動計畫寫成 9 項，<strong>原文是 10 項</strong>。<a href="https://siliconangle.com/2026/12/24/pentagons-2026-cyber-strategy-gives-private-companies-a-bigger-role-in-cyber-operations/" target="_blank" rel="noopener noreferrer">SiliconANGLE</a> 整合既有採訪，指出合格廠商名單沒公布。</p>
+<p>亞洲方面，時事通信社把重心放在本土防衛與嚇阻中國；<a href="https://cyber.nexsight.co/articles/2026/12/25/us-war-department-2026-cyber-strategy-ai-china-2026-12-25/" target="_blank" rel="noopener noreferrer">NEXSIGHT</a> 對第一島鏈、HFO 條件、CEaaS 與 SI 都有處理，也指出文件沒有對日本企業直接施加義務。</p>
+<p><a href="https://www.ithome.com.tw/news/181674" target="_blank" rel="noopener noreferrer">iThome 181674</a> 的基本事實可靠，並連到官方 PDF。和原件逐項比對，落差在這裡：</p>
+<ul><li>SI：有轉述，沒交代 EO 14434 的行政用語背景。</li><li>過去的姿態：「被動防禦」的說法略過 2023 年版的前沿防禦。</li><li>未提及：國際法限制、CYBERCOM 2.0、西半球、HFO 排序與負擔分攤、DCI 韌性。</li><li>行動計畫：只涵蓋部分內容，沒有完整呈現十項。</li></ul>
+<h3>直接評論</h3>
+<p>目前不多。民主防衛基金會（FDD）的退役少將 Mark Montgomery 在 Defense One 那篇受訪，肯定重視長期戰略效果與企業合作，但懷疑現有軍種是否真會優先建設網路能力，仍主張成立獨立網路軍種。同篇一名匿名美國前國防官員認為，公開版的威脅圖像太窄、對 AI 著墨可能不足。<a href="https://www.btigroup.com/post/ai-cybersecurity-update-december-25-2026/" target="_blank" rel="noopener noreferrer">BTI 的 Eric Brackett</a> 則把共同責任與持續運作轉成企業的修復排序問題；該文帶有服務推廣性質。</p>
+<h3>發布前的平行研究</h3>
+<p>這些不是對本文件的評論，但能補上背景：</p>
+<ul><li>台灣：<a href="https://www.csis.org/analysis/taiwan-needs-ai-cyber-shield-now-defend-against-invasion" target="_blank" rel="noopener noreferrer">CSIS</a>（7 月）主張建立全社會 AI 網路防護；<a href="https://www.atlanticcouncil.org/in-depth-research-reports/report/strengthening-taiwans-resiliency/" target="_blank" rel="noopener noreferrer">Atlantic Council</a>（2024 年）討論韌性與 HFO，當時台灣未被公開確認參與；<a href="https://www.cnas.org/publications/reports/thwarting-communications-blackout" target="_blank" rel="noopener noreferrer">CNAS</a>（5 月）提醒衛星難以完全取代海纜容量。</li><li>企業角色：<a href="https://www.rusi.org/explore-our-research/publications/cyber-effects-perspectives/accreditation-model-private-sector-offensive-cyber-operations" target="_blank" rel="noopener noreferrer">RUSI</a> 提出分級認證與事後審查；<a href="https://www.lawfaremedia.org/article/cyber-offense--how-far-can-private-organizations-go" target="_blank" rel="noopener noreferrer">Lawfare</a> 梳理企業越出自家網路的法律責任；<a href="https://www.justsecurity.org/161750/french-perspective-trump-cyber/" target="_blank" rel="noopener noreferrer">Just Security</a> 呈現法國偏向政府專責反制的立場。</li><li>升級風險：Jason Healey 與 Gary Corn 在 <a href="https://breakingdefense.com/2026/10/how-the-pentagon-wants-to-buy-cyber-outcomes-not-equipment/" target="_blank" rel="noopener noreferrer">10 月 27 日的採訪</a>分別提醒過度使用網路手段的升級風險，以及企業遭報復與海外法律責任。</li><li>國際法：<a href="https://www.cambridge.org/core/books/tallinn-manual-20-on-the-international-law-applicable-to-cyber-operations/E4FFD83EA790D7C4C3C28FC9CA2FB6C9" target="_blank" rel="noopener noreferrer">Tallinn Manual 2.0</a> 是沒有法律拘束力的專家研究。</li></ul>
+<h3>檢索缺口</h3>
+<p>紐時與 Bloomberg 原站受付費牆或存取限制，靠轉載核對。Reuters、AP、Washington Post、Wall Street Journal、Financial Times 尚未確認有直接報導，不等於沒報。除 FDD 研究員受訪外，尚未找到大型智庫的發布後專文；台灣的 INDSR 等機構也尚未確認有直接評論。</p>
+<h2 id="sec-11">九、結論：回到三個問題</h2>
+<p>這份摘要提高了第一島鏈、盟友成果、民間能力和 AI 在美軍網路戰裡的分量。對台灣讀者，比較用得上的是回頭問自己：</p>
+<ol class="takeaways"><li>主要雲端、身分系統或國際連線斷一小時，哪三項服務靠<strong>離線備援與手動程序</strong>還撐得住？</li><li>AI 工具在自家網路裡的建議與隔離權限切開了嗎？越出自家邊界的動作是否預設封鎖？</li><li>要向合作夥伴證明自己有進步時，拿得出<strong>修復時間、查找時間與演練結果</strong>嗎？</li></ol>
+<h2 id="sec-12">製作說明</h2>
+<p>本文由 AI 模型完成，未經人工逐句校稿。事實以官方 PDF 文字為準，Gemini 負責統籌與建置網頁，Codex 協助查證行政命令、2023 年版與各方報導，Claude 模型負責資安透鏡、改寫與審稿；推論與建議和官方內容分開標示。譯文見<a href="translation-zh.html">全文繁中譯本</a>。</p>
+<h2 id="sec-13">來源清單</h2>
+<h3>官方與法規</h3>
+<ul class="sources"><li><a href="https://media.defense.gov/2026/Dec/24/2004050210/-1/-1/1/2026-CYBER-STRATEGY-UNCLASSIFIED-SUMMARY.PDF" target="_blank" rel="noopener noreferrer">2026 Cyber Strategy 非機密摘要（官方 PDF）</a>／<a href="https://www.govexec.com/media/general/embargoed_-_unclassified_summary_of_dow_2026_cyber_strategy.pdf" target="_blank" rel="noopener noreferrer">GovExec 副本</a></li><li><a href="https://www.whitehouse.gov/wp-content/uploads/2025/09/eo-14347.pdf" target="_blank" rel="noopener noreferrer">EO 14347</a>、<a href="https://uscode.house.gov/us/usc/119-154/t10/s111/" target="_blank" rel="noopener noreferrer">10 U.S.C. §111</a>、<a href="https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/" target="_blank" rel="noopener noreferrer">EO 14434</a></li><li><a href="https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf" target="_blank" rel="noopener noreferrer">2025 NSS</a>、<a href="https://media.defense.gov/2026/Jan/23/2003864773/-1/-1/0/2026-NATIONAL-DEFENSESTRATEGY.PDF" target="_blank" rel="noopener noreferrer">2026 NDS</a>、<a href="https://www.whitehouse.gov/wp-content/uploads/2026/03/President-Trumps-Cyber-Strategy-for-America.pdf" target="_blank" rel="noopener noreferrer">白宮網路戰略</a></li><li><a href="https://media.defense.gov/2023/Sep/12/2003299076/-1/-1/1/2023_DOD_Cyber_Strategy_Summary.PDF" target="_blank" rel="noopener noreferrer">2023 DoD Cyber Strategy 摘要</a></li><li>資通安全署：<a href="https://moda.gov.tw/ACS/press/news/press/20572" target="_blank" rel="noopener noreferrer">先進 AI 資安風險政策</a>、<a href="https://moda.gov.tw/ACS/press/news/press/19708" target="_blank" rel="noopener noreferrer">CII 資安防護建議</a></li></ul>
+<h3>直接報導與評論</h3>
+<ul class="sources"><li><a href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html" target="_blank" rel="noopener noreferrer">NYT</a>（<a href="https://gvwire.com/2026/12/24/pentagon-seeks-bigger-role-for-industry-in-military-cyber-operations/" target="_blank" rel="noopener noreferrer">轉載</a>）、<a href="https://www.bloomberg.com/news/articles/2026-12-24/new-pentagon-cyber-strategy-calls-for-closer-private-sector-ties" target="_blank" rel="noopener noreferrer">Bloomberg</a>（<a href="https://www.arcamax.com/currentnews/newsheadlines/s-4372000" target="_blank" rel="noopener noreferrer">轉載</a>）</li><li><a href="https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/" target="_blank" rel="noopener noreferrer">Defense One</a>、<a href="https://www.nextgov.com/cybersecurity/2026/12/pentagon-firms-cyber-operations-strategy/417985/?oref=ng-category-lander-top-story" target="_blank" rel="noopener noreferrer">Nextgov/FCW</a></li><li><a href="https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/" target="_blank" rel="noopener noreferrer">Breaking Defense</a>、<a href="https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/" target="_blank" rel="noopener noreferrer">DefenseScoop</a>、<a href="https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking" target="_blank" rel="noopener noreferrer">The Record</a>、<a href="https://siliconangle.com/2026/12/24/pentagons-2026-cyber-strategy-gives-private-companies-a-bigger-role-in-cyber-operations/" target="_blank" rel="noopener noreferrer">SiliconANGLE</a></li><li><a href="https://www.risktaisaku.com/articles/370687327992" target="_blank" rel="noopener noreferrer">時事通信社（リスク対策.com）</a>、<a href="https://cyber.nexsight.co/articles/2026/12/25/us-war-department-2026-cyber-strategy-ai-china-2026-12-25/" target="_blank" rel="noopener noreferrer">NEXSIGHT</a>、<a href="https://www.ithome.com.tw/news/181674" target="_blank" rel="noopener noreferrer">iThome 181674</a>、<a href="https://www.btigroup.com/post/ai-cybersecurity-update-december-25-2026/" target="_blank" rel="noopener noreferrer">BTI</a></li></ul>
+<h3>發布前研究與法律參考</h3>
+<ul class="sources"><li><a href="https://www.csis.org/analysis/taiwan-needs-ai-cyber-shield-now-defend-against-invasion" target="_blank" rel="noopener noreferrer">CSIS</a>、<a href="https://www.atlanticcouncil.org/in-depth-research-reports/report/strengthening-taiwans-resiliency/" target="_blank" rel="noopener noreferrer">Atlantic Council</a>、<a href="https://www.cnas.org/publications/reports/thwarting-communications-blackout" target="_blank" rel="noopener noreferrer">CNAS</a>、<a href="https://www.rusi.org/explore-our-research/publications/cyber-effects-perspectives/accreditation-model-private-sector-offensive-cyber-operations" target="_blank" rel="noopener noreferrer">RUSI</a></li><li><a href="https://www.lawfaremedia.org/article/cyber-offense--how-far-can-private-organizations-go" target="_blank" rel="noopener noreferrer">Lawfare（5 月）</a>、<a href="https://www.lawfaremedia.org/article/white-house-unveils-program-to-authorize-private-sector-cyber-surveillance-and-disruption-operations" target="_blank" rel="noopener noreferrer">Lawfare（9 月）</a>、<a href="https://www.justsecurity.org/161750/french-perspective-trump-cyber/" target="_blank" rel="noopener noreferrer">Just Security</a>、<a href="https://breakingdefense.com/2026/10/how-the-pentagon-wants-to-buy-cyber-outcomes-not-equipment/" target="_blank" rel="noopener noreferrer">Breaking Defense（10 月）</a></li><li><a href="https://blogs.icrc.org/law-and-policy/2025/11/04/from-hackers-to-tech-companies-ihl-and-the-involvement-of-civilians-in-ict-activities-in-armed-conflict/" target="_blank" rel="noopener noreferrer">ICRC</a>、<a href="https://www.cambridge.org/core/books/tallinn-manual-20-on-the-international-law-applicable-to-cyber-operations/E4FFD83EA790D7C4C3C28FC9CA2FB6C9" target="_blank" rel="noopener noreferrer">Tallinn Manual 2.0</a>、<a href="https://indsr.org.tw/respublicationcon?pid=5595&amp;resid=3022&amp;uid=13" target="_blank" rel="noopener noreferrer">INDSR 杜貞儀</a></li></ul>
+</article></main>
+<footer>
+<p>本頁為對美國戰爭部《2026 Department of War Cyber Strategy – Unclassified Summary》（2026-12-24 公開、2026-11-20 備忘錄簽署）的非官方深度導讀。本導讀的研究、翻譯、撰稿、查證與圖表由 AI 模型協作完成，並非人類分析，未經人工逐句校稿（分工見文末〈製作說明〉）。</p>
+</footer>
+</div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="圖片放大檢視"><button type="button" aria-label="關閉放大檢視">關閉（Esc）</button></div>
+<script>
+(function(){
+  var box=document.getElementById('lightbox'), big=box.querySelector('img')||box.appendChild(document.createElement('img')), btn=box.querySelector('button'), last=null;
+  function open(img){last=img;big.src=img.currentSrc||img.src;big.alt=img.alt;box.classList.add('is-open');btn.focus();}
+  function close(){box.classList.remove('is-open');big.removeAttribute('src');if(last){last.focus();}}
+  document.querySelectorAll('figure img').forEach(function(img){
+    img.addEventListener('click',function(){open(img);});
+    img.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(img);}});
+  });
+  box.addEventListener('click',function(e){if(e.target===box||e.target===btn){close();}});
+  document.addEventListener('keydown',function(e){
+    if(!box.classList.contains('is-open'))return;
+    if(e.key==='Escape'){close();}
+    if(e.key==='Tab'){e.preventDefault();btn.focus();}
+  });
+})();
+</script>
+<script data-polish>
+/* 古銅簡報社論 Bronze Briefing Editorial — dow-cyber-strategy-2026 */
+(function () {
+  'use strict';
+
+  var STORE_KEY = 'dg-dow-cyber-strategy-2026-read';
+  var PILLARS = ['全部', '全域整合', '主動對抗', '組織重塑'];
+  var FOCUSES = ['全部', '治理與夥伴', '技術與防禦', '戰略與區域'];
+
+  /* en＝第 8 頁條目名稱；zh＝本文中譯；key＝對應關鍵詞；gap＝本文提出的待觀察問題 */
+  var ACTIONS = [
+    { id: 1, pillar: '組織重塑', focus: '技術與防禦', key: 'CYBERCOM 2.0',
+      en: 'Implement Revised Cyber Force Generation Model',
+      zh: '落實修訂後的網路部隊戰力生成模式',
+      gap: '「修訂後」改了哪些做法？何時完成，又用什麼指標判斷戰力真的提升？' },
+    { id: 2, pillar: '全域整合', focus: '戰略與區域', key: '',
+      en: 'Integrate Cyber for American Advantage in the Western Hemisphere',
+      zh: '整合網路力量，確立美國在西半球的優勢',
+      gap: '涵蓋哪些國家與任務？與當地政府如何分工，行動界線畫在哪裡？' },
+    { id: 3, pillar: '主動對抗', focus: '戰略與區域', key: '',
+      en: 'Implement a Framework for Contesting Adversaries in Cyberspace',
+      zh: '落實在網路空間與對手對抗的框架',
+      gap: '什麼情況會觸發行動？由誰授權，又如何控制升高衝突的風險？' },
+    { id: 4, pillar: '組織重塑', focus: '治理與夥伴', key: '',
+      en: 'Optimize Cyber Force Structure and Employment',
+      zh: '最佳化網路部隊的結構與運用',
+      gap: '編制會增加、減少還是重組？各軍種與網路司令部的權責如何調整？' },
+    { id: 5, pillar: '主動對抗', focus: '戰略與區域', key: 'China',
+      en: 'Unify Efforts against Hardest Targets',
+      zh: '統合力量，應對最難對付的目標',
+      gap: '「最難對付」依什麼標準認定？由哪個單位統合，資源如何排序？' },
+    { id: 6, pillar: '全域整合', focus: '技術與防禦', key: 'SI、ML',
+      en: 'Accelerate SI and ML Adoption for Cyber Superiority',
+      zh: '加速採用 SI 與 ML，取得網路優勢',
+      gap: '先用在哪些任務？模型出錯時由誰負責，人員在哪個環節把關？' },
+    { id: 7, pillar: '全域整合', focus: '戰略與區域', key: '',
+      en: 'Enhance Cyber Integration into DoW Plans',
+      zh: '強化網路力量與戰爭部各項計畫的整合',
+      gap: '會納入哪些計畫？網路效果如何與其他作戰領域同步，又怎麼驗證？' },
+    { id: 8, pillar: '全域整合', focus: '治理與夥伴', key: 'CEaaS',
+      en: 'Operationalize Relationships with the Private Sector',
+      zh: '讓與私部門的關係能實際支援行動',
+      gap: '企業參與到什麼程度？法律責任、資料分享與採購條件如何安排？' },
+    { id: 9, pillar: '主動對抗', focus: '治理與夥伴', key: '',
+      en: 'Drive Ally and Partner Burden-Sharing and Security Cooperation',
+      zh: '推動盟友與夥伴分攤責任，深化安全合作',
+      gap: '各國要分攤什麼、分攤多少？情報分享與能力建置有沒有對應承諾？' },
+    { id: 10, pillar: '主動對抗', focus: '技術與防禦', key: 'DCI',
+      en: 'Transform DoW Defensive Cyber Posture',
+      zh: '改造戰爭部的網路防禦態勢',
+      gap: '優先保護哪些系統？舊系統如何處理，改造進度由誰查核？' }
+  ];
+
+  var reduceMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+  function all(selector, root) {
+    return Array.prototype.slice.call((root || document).querySelectorAll(selector));
+  }
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) { node.className = className; }
+    if (text !== undefined) { node.textContent = text; }
+    return node;
+  }
+
+  function button(className, text) {
+    var node = el('button', className, text);
+    node.type = 'button';
+    return node;
+  }
+
+  function findHeading(words) {
+    var heads = all('h2');
+    for (var w = 0; w < words.length; w++) {
+      for (var i = 0; i < heads.length; i++) {
+        if (heads[i].textContent.indexOf(words[w]) !== -1) { return heads[i]; }
+      }
+    }
+    return null;
+  }
+
+  /* ---------- 閱讀時間：中文 400 字／分，英文 200 詞／分 ---------- */
+
+  function initReadTime() {
+    var hero = document.querySelector('header.hero');
+    var body = document.querySelector('main#main article') || document.querySelector('main');
+    if (!hero || !body) { return; }
+    var text = body.textContent;
+    var cjk = (text.match(/[\u3400-\u9fff]/g) || []).length;
+    var words = (text.match(/[A-Za-z0-9][A-Za-z0-9'’.-]*/g) || []).length;
+    var minutes = Math.max(1, Math.round(cjk / 400 + words / 200));
+    var pill = document.querySelector('.dg-readtime');
+    if (!pill) {
+      pill = el('span', 'dg-readtime');
+      (hero.querySelector('.byline') || hero).appendChild(pill);
+    }
+    pill.textContent = '閱讀約 ' + minutes + ' 分鐘';
+  }
+
+  /* ---------- 重點卡：依段落開頭文字區分官方明寫與留白 ---------- */
+
+  function initSummaryCard() {
+    all('section.summary-card li, section.summary-card p').forEach(function (node) {
+      if (node.tagName === 'P' && node.closest('li')) { return; }
+      var text = node.textContent.trim().replace(/^[【「\[（(]/, '');
+      if (/^(官方明寫|官方摘要明寫|官方寫明|摘要明寫|明寫)/.test(text)) {
+        node.classList.add('dg-stated');
+      } else if (/^(留白|摘要留白|公開版留白|公開版未|官方未|摘要未|未說明|待觀察)/.test(text)) {
+        node.classList.add('dg-blank');
+      }
+    });
+  }
+
+  /* ---------- 互動探索器 ---------- */
+
+  function loadRead() {
+    try {
+      var saved = JSON.parse(window.localStorage.getItem(STORE_KEY));
+      if (!Array.isArray(saved)) { return []; }
+      return ACTIONS.map(function (a) { return a.id; }).filter(function (id) {
+        return saved.indexOf(id) !== -1;
+      });
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function saveRead(read) {
+    try {
+      window.localStorage.setItem(STORE_KEY, JSON.stringify(read));
+    } catch (e) { /* 儲存空間不可用時，已閱標記只在本次瀏覽有效 */ }
+  }
+
+  function buildCard(action, onMark) {
+    var card = el('div', 'ax-card');
+    card.setAttribute('role', 'listitem');
+
+    var head = el('div', 'ax-head');
+    head.appendChild(el('span', 'ax-num', String(action.id)));
+    head.appendChild(el('h4', 'ax-name', action.zh));
+    card.appendChild(head);
+    card.appendChild(el('p', 'ax-tags', action.pillar + '／' + action.focus));
+
+    var stated = el('div', 'ax-stated');
+    stated.appendChild(el('p', 'ax-kind', '摘要明寫'));
+    var original = el('p', 'ax-en', action.en);
+    original.lang = 'en';
+    stated.appendChild(original);
+    if (action.key) { stated.appendChild(el('p', 'ax-key', '對應關鍵詞：' + action.key)); }
+    card.appendChild(stated);
+
+    var blank = el('div', 'ax-blank');
+    blank.appendChild(el('p', 'ax-kind', '公開版留白（待觀察）'));
+    blank.appendChild(el('p', '', action.gap));
+    card.appendChild(blank);
+
+    var mark = button('ax-mark', '已閱');
+    mark.setAttribute('aria-label', '已閱：第 ' + action.id + ' 項');
+    mark.addEventListener('click', function () { onMark(action.id); });
+    card.appendChild(mark);
+
+    return { action: action, node: card, mark: mark };
+  }
+
+  function initExplorer() {
+    if (document.getElementById('action-explorer')) { return; }
+    var heading = findHeading(['十項戰略行動', '互動探索']);
+    if (!heading) { return; }
+
+    var state = { pillar: '全部', focus: '全部', list: false, read: loadRead() };
+
+    var root = el('div');
+    root.id = 'action-explorer';
+    root.setAttribute('role', 'region');
+    root.setAttribute('aria-labelledby', 'ax-title');
+
+    var title = el('h3', 'ax-title', '逐項檢視十項行動');
+    title.id = 'ax-title';
+    root.appendChild(title);
+    root.appendChild(el('p', 'ax-note', '實線框是摘要列出的條目名稱，虛線框是讀完後仍要追問的事。'));
+
+    var filters = el('div', 'ax-filters');
+    root.appendChild(filters);
+
+    function buildFilter(label, className, values, field) {
+      var wrap = el('div');
+      wrap.setAttribute('role', 'group');
+      wrap.setAttribute('aria-label', label);
+      wrap.appendChild(el('p', 'ax-label', label));
+      var row = el('div', 'ax-buttons ' + className);
+      var items = values.map(function (value) {
+        var node = button('', value);
+        var count = el('span', 'ax-count');
+        node.appendChild(count);
+        node.addEventListener('click', function () {
+          state[field] = value;
+          render();
+        });
+        row.appendChild(node);
+        return { value: value, node: node, count: count };
+      });
+      wrap.appendChild(row);
+      filters.appendChild(wrap);
+      return items;
+    }
+
+    var pillarItems = buildFilter('優先支柱', 'ax-pillars', PILLARS, 'pillar');
+    var focusItems = buildFilter('焦點分類', 'ax-focus', FOCUSES, 'focus');
+
+    var bar = el('div', 'ax-bar');
+    var status = el('div', 'ax-status');
+    var summary = el('p', 'ax-summary');
+    summary.setAttribute('aria-live', 'polite');
+    var readText = el('p', 'ax-read');
+    var track = el('div', 'ax-track');
+    track.setAttribute('aria-hidden', 'true');
+    var fill = el('div', 'ax-fill');
+    track.appendChild(fill);
+    status.appendChild(summary);
+    status.appendChild(readText);
+    status.appendChild(track);
+    bar.appendChild(status);
+
+    var tools = el('div', 'ax-buttons');
+    var listToggle = button('ax-view', '精簡清單');
+    listToggle.addEventListener('click', function () {
+      state.list = !state.list;
+      render();
+    });
+    var reset = button('ax-reset', '重設篩選與已閱');
+    reset.addEventListener('click', function () {
+      state.pillar = '全部';
+      state.focus = '全部';
+      state.read = [];
+      saveRead(state.read);
+      render();
+    });
+    tools.appendChild(listToggle);
+    tools.appendChild(reset);
+    bar.appendChild(tools);
+    root.appendChild(bar);
+
+    var grid = el('div', 'ax-grid');
+    grid.setAttribute('role', 'list');
+    var cards = ACTIONS.map(function (action) {
+      var card = buildCard(action, function (id) {
+        var at = state.read.indexOf(id);
+        if (at === -1) { state.read.push(id); } else { state.read.splice(at, 1); }
+        saveRead(state.read);
+        render();
+      });
+      grid.appendChild(card.node);
+      return card;
+    });
+    root.appendChild(grid);
+
+    var empty = el('p', 'ax-empty', '這個組合沒有對應的行動。把其中一層篩選改回「全部」，就能看到其他項目。');
+    root.appendChild(empty);
+
+    var foot = el('div', 'ax-foot');
+    foot.appendChild(el('p', 'ax-note', '本探索器資料出自官方非機密摘要第 8 頁，留白欄位為本文透鏡觀察。'));
+    foot.appendChild(el('p', 'ax-note', '「摘要明寫」只列條目名稱，中文標題為本文翻譯；關鍵詞與分類依本文整理。'));
+    root.appendChild(foot);
+
+    function matches(action, pillar, focus) {
+      return (pillar === '全部' || action.pillar === pillar) &&
+             (focus === '全部' || action.focus === focus);
+    }
+
+    function countOf(pillar, focus) {
+      return ACTIONS.filter(function (a) { return matches(a, pillar, focus); }).length;
+    }
+
+    function render() {
+      pillarItems.forEach(function (item) {
+        item.node.setAttribute('aria-pressed', String(item.value === state.pillar));
+        item.count.textContent = countOf(item.value, state.focus);
+      });
+      focusItems.forEach(function (item) {
+        item.node.setAttribute('aria-pressed', String(item.value === state.focus));
+        item.count.textContent = countOf(state.pillar, item.value);
+      });
+      cards.forEach(function (card) {
+        var isRead = state.read.indexOf(card.action.id) !== -1;
+        card.node.hidden = !matches(card.action, state.pillar, state.focus);
+        card.node.classList.toggle('is-read', isRead);
+        card.mark.setAttribute('aria-pressed', String(isRead));
+      });
+
+      var shown = countOf(state.pillar, state.focus);
+      var chosen = [state.pillar, state.focus].filter(function (v) { return v !== '全部'; });
+      summary.textContent = '顯示 ' + shown + '／' + ACTIONS.length + ' 項' +
+        (chosen.length ? '：' + chosen.join(' × ') : '');
+      readText.textContent = '已閱 ' + state.read.length + '／' + ACTIONS.length;
+      fill.style.transform = 'scaleX(' + state.read.length / ACTIONS.length + ')';
+      empty.hidden = shown !== 0;
+      grid.hidden = shown === 0;
+      grid.classList.toggle('is-list', state.list);
+      listToggle.setAttribute('aria-pressed', String(state.list));
+    }
+
+    render();
+
+    var next = heading.nextElementSibling;
+    var anchor = next && next.tagName !== 'H2' ? next : heading;
+    anchor.insertAdjacentElement('afterend', root);
+  }
+
+  /* ---------- 浮動跳轉列 ---------- */
+
+  function initFab() {
+    if (document.getElementById('dg-fab')) { return null; }
+    var fab = el('div');
+    fab.id = 'dg-fab';
+    fab.setAttribute('role', 'navigation');
+    fab.setAttribute('aria-label', '快速跳轉');
+    fab.hidden = true;
+
+    var behavior = reduceMotion ? 'auto' : 'smooth';
+
+    function add(label, go) {
+      var node = button('', label);
+      node.addEventListener('click', go);
+      fab.appendChild(node);
+    }
+
+    function addTarget(label, target) {
+      if (!target) { return; }
+      add(label, function () {
+        target.scrollIntoView({ behavior: behavior, block: 'start' });
+        target.setAttribute('tabindex', '-1');
+        target.focus({ preventScroll: true });
+      });
+    }
+
+    addTarget('行動計畫', findHeading(['十項戰略行動', '互動探索', '行動計畫']));
+    addTarget('資安風險', findHeading(['資安風險', '風險']));
+    add('頂部', function () { window.scrollTo({ top: 0, behavior: behavior }); });
+
+    document.body.appendChild(fab);
+    return fab;
+  }
+
+  /* ---------- 捲動：進度條、scroll spy、顯影 ---------- */
+
+  function initScroll(fab) {
+    var progress = document.getElementById('dg-progress');
+    if (!progress) {
+      progress = el('div');
+      progress.id = 'dg-progress';
+      progress.setAttribute('aria-hidden', 'true');
+      document.body.appendChild(progress);
+    }
+
+    var navList = document.querySelector('nav.toc ul');
+    var spy = all('nav.toc a[href^="#"]').map(function (link) {
+      var id = link.getAttribute('href').slice(1);
+      try { id = decodeURIComponent(id); } catch (e) { /* 非編碼字串，沿用原值 */ }
+      return { link: link, target: document.getElementById(id) };
+    }).filter(function (item) { return item.target; });
+    var active = null;
+
+    var pending = [];
+    if (!reduceMotion) {
+      pending = all('main h2, main figure, main aside.note, main section.summary-card, main .table-scroll')
+        .filter(function (node) {
+          return !node.parentElement.closest('figure, aside.note, section.summary-card, .table-scroll') &&
+                 node.getBoundingClientRect().top > window.innerHeight;
+        });
+      pending.forEach(function (node) { node.classList.add('dg-anim', 'dg-pre'); });
+    }
+
+    function reveal(node) { node.classList.remove('dg-pre'); }
+
+    function revealAll() {
+      pending.forEach(reveal);
+      pending = [];
+    }
+
+    function setActive(item) {
+      if (item === active) { return; }
+      if (active) {
+        active.link.classList.remove('is-active');
+        active.link.removeAttribute('aria-current');
+      }
+      active = item;
+      if (!item) { return; }
+      item.link.classList.add('is-active');
+      item.link.setAttribute('aria-current', 'location');
+      if (navList) {
+        var box = navList.getBoundingClientRect();
+        var link = item.link.getBoundingClientRect();
+        navList.scrollLeft += link.left + link.width / 2 - (box.left + box.width / 2);
+      }
+    }
+
+    function update() {
+      var y = window.pageYOffset;
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      progress.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, Math.max(0, y / max)) : 0) + ')';
+
+      var current = null;
+      spy.forEach(function (item) {
+        if (item.target.getBoundingClientRect().top <= 100) { current = item; }
+      });
+      if (spy.length && max > 0 && y >= max - 2) { current = spy[spy.length - 1]; }
+      setActive(current);
+
+      if (fab) { fab.hidden = y < 400; }
+
+      var line = window.innerHeight * 0.92;
+      pending = pending.filter(function (node) {
+        if (node.getBoundingClientRect().top > line) { return true; }
+        reveal(node);
+        return false;
+      });
+    }
+
+    var queued = false;
+    function schedule() {
+      if (queued) { return; }
+      queued = true;
+      window.requestAnimationFrame(function () {
+        queued = false;
+        update();
+      });
+    }
+
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule);
+    window.addEventListener('beforeprint', revealAll);
+
+    /* 兜底：載入後全部顯影；圖片卡住、load 遲遲不觸發時，4 秒後也會執行 */
+    function afterLoad() {
+      schedule();
+      window.setTimeout(revealAll, 1200);
+    }
+    if (document.readyState === 'complete') {
+      afterLoad();
+    } else {
+      window.addEventListener('load', afterLoad);
+    }
+    window.setTimeout(revealAll, 4000);
+
+    update();
+  }
+
+  function init() {
+    initReadTime();
+    initSummaryCard();
+    initExplorer();
+    initScroll(initFab());
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+
+</script>
+</body>
+</html>
