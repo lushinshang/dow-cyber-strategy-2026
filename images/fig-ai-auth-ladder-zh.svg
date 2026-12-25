@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="t d" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif"><title id="t">AI 代理權限階梯與人類核准邊界</title><desc id="d">AI 分析速度可提高，但授權責任必須分級保留：自動執行、依規則執行、人工核准、預設封鎖禁止未授權操作外部系統。</desc>
+<style>
+.ln{fill:none;stroke:#8a5520;stroke-width:2.5;stroke-dasharray:1;stroke-dashoffset:1;animation:draw .8s ease-out .3s forwards}
+.r1{opacity:.4;animation:fade .55s ease-out .05s forwards}
+.r2{opacity:.4;animation:fade .55s ease-out .22s forwards}
+.r3{opacity:.4;animation:fade .55s ease-out .4s forwards}
+.r4{opacity:.4;animation:fade .55s ease-out .58s forwards}
+.guard{opacity:.45;animation:fade .6s ease-out .7s forwards}
+.flow{fill:none;stroke:#c4935a;stroke-width:2.2;stroke-dasharray:5 16;opacity:.8;animation:flow 2.8s linear infinite}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fade{to{opacity:1}}
+@keyframes flow{from{stroke-dashoffset:21}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.ln,.flow,.r1,.r2,.r3,.r4,.guard{animation:none!important;stroke-dashoffset:0!important;opacity:1!important}}
+</style>
+<rect x="0" y="0" width="1200" height="560" fill="#f3f5f8"/>
+<rect x="48" y="24" width="64" height="4" fill="#8a5520"/>
+<text x="48" y="68" font-size="34" font-weight="700" fill="#0f172a" font-family="'Noto Serif TC','Songti TC','PMingLiU',serif">AI 代理權限階梯：速度加速，核准留在人</text>
+<text x="48" y="100" font-size="18" fill="#465366">風險越高，越要把人工核准、中止權與復原機制放在動作之前</text>
+
+<!-- Step Bars -->
+<g class="r1">
+  <rect x="48" y="138" width="460" height="72" rx="4" fill="#ffffff" stroke="#cdd6e4" stroke-width="2"/>
+  <rect x="48" y="138" width="8" height="72" fill="#2f6f5e"/>
+  <text x="72" y="169" font-size="19" font-weight="700" fill="#0f172a">L1｜自動執行（低風險唯讀）</text>
+  <text x="72" y="196" font-size="17" fill="#465366">分析日誌、彙整威脅情資、產出處置建議</text>
+</g>
+<g class="r2">
+  <rect x="48" y="226" width="540" height="72" rx="4" fill="#ffffff" stroke="#1a4f82" stroke-width="2"/>
+  <rect x="48" y="226" width="8" height="72" fill="#1a4f82"/>
+  <text x="72" y="257" font-size="19" font-weight="700" fill="#0f172a">L2｜依預設規則執行（可逆限縮）</text>
+  <text x="72" y="284" font-size="17" fill="#465366">依風險條件停用一般帳號（須留稽核與回復）</text>
+</g>
+<g class="r3">
+  <rect x="48" y="314" width="640" height="72" rx="4" fill="#1a365d" stroke="#1a365d" stroke-width="2"/>
+  <rect x="48" y="314" width="8" height="72" fill="#c4935a"/>
+  <text x="72" y="345" font-size="19" font-weight="700" fill="#ffffff">L3｜人工核准與變更管理（高衝擊）</text>
+  <text x="72" y="372" font-size="17" fill="#e2e8f0">隔離重要伺服器、修改核心政策、中斷關鍵設施（專責核准）</text>
+</g>
+<g class="r4">
+  <rect x="48" y="402" width="740" height="72" rx="4" fill="#0f172a" stroke="#8a5520" stroke-width="2.5"/>
+  <rect x="48" y="402" width="8" height="72" fill="#8a5520"/>
+  <text x="72" y="433" font-size="19" font-weight="700" fill="#dcb27e">L4｜預設封鎖／禁止（越出自家邊界）</text>
+  <text x="72" y="460" font-size="17" fill="#e2e8f0">未經授權操作外部系統 → 一律禁止，交由有權機關處理</text>
+</g>
+
+<!-- Connector to Guardrail Panel -->
+<path pathLength="1" class="ln" d="M812 174H860V438H812"/>
+<path pathLength="1" class="ln" d="M860 306H888"/>
+<path class="flow" d="M812 174H860V438"/>
+
+<!-- Right Panel: ACSC Guardrails -->
+<g class="guard">
+  <rect x="888" y="138" width="264" height="336" rx="4" fill="#ffffff" stroke="#8a5520" stroke-width="2"/>
+  <rect x="888" y="138" width="264" height="44" fill="#8a5520"/>
+  <text x="1020" y="167" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">五眼聯盟／ACSC 護欄</text>
+
+  <text x="910" y="216" font-size="17" font-weight="700" fill="#0f172a">1. 最小權限</text>
+  <text x="910" y="241" font-size="17" fill="#465366">從低風險固定任務開始</text>
+  <line x1="910" y1="258" x2="1130" y2="258" stroke="#d6dde8"/>
+
+  <text x="910" y="288" font-size="17" font-weight="700" fill="#0f172a">2. 人工監督</text>
+  <text x="910" y="313" font-size="17" fill="#465366">高風險動作前保留否決</text>
+  <line x1="910" y1="330" x2="1130" y2="330" stroke="#d6dde8"/>
+
+  <text x="910" y="360" font-size="17" font-weight="700" fill="#0f172a">3. 中止與回復</text>
+  <text x="910" y="385" font-size="17" fill="#465366">緊急中止與回滾機制</text>
+  <line x1="910" y1="402" x2="1130" y2="402" stroke="#d6dde8"/>
+
+  <text x="910" y="432" font-size="17" font-weight="700" fill="#0f172a">4. 完整稽核</text>
+  <text x="910" y="457" font-size="17" fill="#465366">保護模型 ≠ 不會做錯</text>
+</g>
+
+<text x="48" y="520" font-size="17" fill="#465366">資料依據：澳洲 ACSC（五眼聯盟聯合）AI 代理安全導入指引；權限分級為本文建議，非美方戰略明文。</text>
+</svg>

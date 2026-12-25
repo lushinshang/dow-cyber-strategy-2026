@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1120" width="720" height="1120" role="img" aria-labelledby="t d" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif"><title id="t">AI 代理權限階梯與人類核准邊界</title><desc id="d">AI 分析速度可提高，但授權責任必須分級保留：自動執行、依規則執行、人工核准、預設封鎖禁止未授權操作外部系統。</desc>
+<style>
+.r1{opacity:.4;animation:fade .5s ease-out .05s forwards}
+.r2{opacity:.4;animation:fade .5s ease-out .22s forwards}
+.r3{opacity:.4;animation:fade .5s ease-out .4s forwards}
+.r4{opacity:.4;animation:fade .5s ease-out .58s forwards}
+.guard{opacity:.45;animation:fade .6s ease-out .72s forwards}
+@keyframes fade{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.r1,.r2,.r3,.r4,.guard{animation:none!important;opacity:1!important}}
+</style>
+<rect x="0" y="0" width="720" height="1120" fill="#f3f5f8"/>
+<rect x="40" y="22" width="60" height="4" fill="#8a5520"/>
+<text x="40" y="68" font-size="33" font-weight="700" fill="#0f172a" font-family="'Noto Serif TC','Songti TC','PMingLiU',serif">AI 代理權限階梯：核准留在人</text>
+<text x="40" y="106" font-size="25" fill="#465366">風險越高，越要把核准與中止權放前面</text>
+
+<g class="r1">
+  <rect x="40" y="142" width="640" height="112" rx="4" fill="#ffffff" stroke="#cdd6e4" stroke-width="2"/>
+  <rect x="40" y="142" width="9" height="112" fill="#2f6f5e"/>
+  <text x="68" y="186" font-size="26" font-weight="700" fill="#0f172a">L1｜自動執行（低風險唯讀）</text>
+  <text x="68" y="226" font-size="25" fill="#465366">分析日誌、彙整情資、提出處置建議</text>
+</g>
+<g class="r2">
+  <rect x="40" y="276" width="640" height="112" rx="4" fill="#ffffff" stroke="#1a4f82" stroke-width="2"/>
+  <rect x="40" y="276" width="9" height="112" fill="#1a4f82"/>
+  <text x="68" y="320" font-size="26" font-weight="700" fill="#0f172a">L2｜依規則執行（可逆限縮）</text>
+  <text x="68" y="360" font-size="25" fill="#465366">依條件停用一般帳號（須稽核與回復）</text>
+</g>
+<g class="r3">
+  <rect x="40" y="410" width="640" height="132" rx="4" fill="#1a365d" stroke="#1a365d" stroke-width="2"/>
+  <rect x="40" y="410" width="9" height="132" fill="#c4935a"/>
+  <text x="68" y="454" font-size="26" font-weight="700" fill="#ffffff">L3｜人工核准與變更管理</text>
+  <text x="68" y="492" font-size="25" fill="#e2e8f0">隔離重要伺服器、修改核心政策、</text>
+  <text x="68" y="524" font-size="25" fill="#e2e8f0">中斷關鍵設施（專責主管核准）</text>
+</g>
+<g class="r4">
+  <rect x="40" y="564" width="640" height="136" rx="4" fill="#0f172a" stroke="#8a5520" stroke-width="2.5"/>
+  <rect x="40" y="564" width="9" height="136" fill="#8a5520"/>
+  <text x="68" y="608" font-size="26" font-weight="700" fill="#dcb27e">L4｜預設封鎖／禁止</text>
+  <text x="68" y="646" font-size="25" fill="#e2e8f0">未經授權操作外部系統 → 禁止，</text>
+  <text x="68" y="678" font-size="25" fill="#e2e8f0">交由有權機關處理</text>
+</g>
+
+<g class="guard">
+  <rect x="40" y="720" width="640" height="296" rx="4" fill="#ffffff" stroke="#8a5520" stroke-width="2"/>
+  <rect x="40" y="720" width="640" height="50" fill="#8a5520"/>
+  <text x="360" y="754" font-size="25" font-weight="700" fill="#ffffff" text-anchor="middle">五眼聯盟／ACSC 四項護欄</text>
+  <text x="68" y="810" font-size="25" font-weight="700" fill="#0f172a">1. 最小權限</text>
+  <text x="242" y="810" font-size="25" fill="#465366">從低風險固定任務開始</text>
+  <line x1="68" y1="832" x2="652" y2="832" stroke="#d6dde8"/>
+  <text x="68" y="872" font-size="25" font-weight="700" fill="#0f172a">2. 人工監督</text>
+  <text x="242" y="872" font-size="25" fill="#465366">高風險動作前保留否決</text>
+  <line x1="68" y1="894" x2="652" y2="894" stroke="#d6dde8"/>
+  <text x="68" y="934" font-size="25" font-weight="700" fill="#0f172a">3. 中止回復</text>
+  <text x="242" y="934" font-size="25" fill="#465366">緊急中止與回滾機制</text>
+  <line x1="68" y1="956" x2="652" y2="956" stroke="#d6dde8"/>
+  <text x="68" y="996" font-size="25" font-weight="700" fill="#0f172a">4. 完整稽核</text>
+  <text x="242" y="996" font-size="25" fill="#465366">保護模型 ≠ 不會做錯</text>
+</g>
+
+<text x="40" y="1060" font-size="25" fill="#465366">依據：澳洲 ACSC AI 代理安全導入指引；</text>
+<text x="40" y="1094" font-size="25" fill="#465366">權限分級為本文建議，非美方戰略明文。</text>
+</svg>

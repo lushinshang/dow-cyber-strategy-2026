@@ -15,7 +15,7 @@
 <rect x="0" y="0" width="1200" height="580" fill="#f3f5f8"/>
 <rect x="48" y="24" width="64" height="4" fill="#8a5520"/>
 <text x="48" y="70" font-size="36" font-weight="700" fill="#0f172a" font-family="'Noto Serif TC','Songti TC','PMingLiU',serif">戰略重心轉移：2023 與 2026 關鍵差異</text>
-<text x="48" y="104" font-size="19" fill="#465366">由被動研究與原則治理，轉向主動對抗、超級智慧實戰與私部門協作</text>
+<text x="48" y="104" font-size="19" fill="#465366">延續前沿防禦基礎，加重作戰整合、超級智慧實戰、私部門交付與戰略成果</text>
 <rect x="248" y="128" width="380" height="382" fill="#ffffff" stroke="#cdd6e4"/>
 <rect x="248" y="128" width="380" height="46" fill="#eaeff6" stroke="#cdd6e4"/>
 <rect x="700" y="128" width="452" height="382" fill="#1a365d"/>
@@ -35,7 +35,7 @@
 
 <g transform="translate(48 280)"><g class="a2"><rect x="0" y="4" width="8" height="32" fill="#1a365d"/><rect x="12" y="5" width="7" height="30" fill="#ffffff" stroke="#1a4f82" stroke-width="2"/><path d="M23 20H39M33 13L39 20L33 27" fill="none" stroke="#8a5520" stroke-width="2"/></g></g>
 <text x="104" y="308" font-size="22" font-weight="700" fill="#0f172a">防禦姿態</text>
-<text x="272" y="307" font-size="19" fill="#465366">被動回應為主（Defensive Crouch）</text>
+<text x="272" y="307" font-size="19" fill="#465366">前沿防禦與持續接戰（部分被批風險規避）</text>
 <g class="b2"><path d="M642 300H686M677 292L686 300L677 308" fill="none" stroke="#8a5520" stroke-width="2.5"/></g>
 <text x="728" y="308" font-size="23" font-weight="600" fill="#ffffff">入侵前偵測瓦解與主動對抗</text>
 

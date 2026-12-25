@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1120" width="720" height="1120" role="img" aria-labelledby="t d" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif"><title id="t">關鍵基礎設施共用服務相依示意</title><desc id="d">從電力供應到電信、雲端與集中式身分驗證，再支撐政府、港埠交通、金融與醫療系統；單一共用節點故障可能同時影響多套原本獨立的業務系統。</desc>
+<style>
+.ln{fill:none;stroke:#1a4f82;stroke-width:2.5;stroke-dasharray:1;stroke-dashoffset:1;animation:draw .8s ease-out forwards}
+.ln-hot{fill:none;stroke:#8a5520;stroke-width:3;stroke-dasharray:1;stroke-dashoffset:1;animation:draw .8s ease-out .35s forwards}
+.flow{fill:none;stroke:#c4935a;stroke-width:2.5;stroke-dasharray:6 18;opacity:.85;animation:flow 2.8s linear infinite}
+.n1{opacity:.45;animation:fade .55s ease-out .05s forwards}
+.n2{opacity:.45;animation:fade .55s ease-out .2s forwards}
+.n3{opacity:.45;animation:fade .55s ease-out .4s forwards}
+.n4{opacity:.45;animation:fade .55s ease-out .6s forwards}
+.n5{opacity:.45;animation:fade .55s ease-out .8s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fade{to{opacity:1}}
+@keyframes flow{from{stroke-dashoffset:24}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.ln,.ln-hot,.flow,.n1,.n2,.n3,.n4,.n5{animation:none!important;stroke-dashoffset:0!important;opacity:1!important}}
+</style>
+<rect x="0" y="0" width="720" height="1120" fill="#f3f5f8"/>
+<rect x="40" y="22" width="60" height="4" fill="#8a5520"/>
+<text x="40" y="68" font-size="33" font-weight="700" fill="#0f172a" font-family="'Noto Serif TC','Songti TC','PMingLiU',serif">關鍵基礎設施：共用服務相依示意</text>
+<text x="40" y="106" font-size="25" fill="#465366">共用節點中斷，可能讓多套業務同時停擺</text>
+
+<!-- Vertical Connectors -->
+<path pathLength="1" class="ln" d="M360 248V272"/>
+<path pathLength="1" class="ln" d="M360 272H196V296"/>
+<path pathLength="1" class="ln" d="M360 272H524V296"/>
+<path pathLength="1" class="ln-hot" d="M196 398V424H360V452"/>
+<path pathLength="1" class="ln-hot" d="M524 398V424H360V452"/>
+<path pathLength="1" class="ln" d="M342 347H378"/>
+<path pathLength="1" class="ln-hot" d="M360 612V656"/>
+<path pathLength="1" class="ln-hot" d="M360 634H196V656"/>
+<path pathLength="1" class="ln-hot" d="M360 634H524V656"/>
+<path pathLength="1" class="ln" d="M196 814V838H360V864"/>
+<path pathLength="1" class="ln" d="M524 814V838H360V864"/>
+<path class="flow" d="M196 398V424H360V452"/>
+<path class="flow" d="M524 398V424H360V452"/>
+<path class="flow" d="M360 612V656"/>
+
+<!-- Tier 1: Power -->
+<g class="n1">
+  <rect x="140" y="152" width="440" height="96" rx="4" fill="#ffffff" stroke="#1a4f82" stroke-width="2.2"/>
+  <rect x="140" y="152" width="440" height="5" fill="#1a4f82"/>
+  <text x="360" y="194" font-size="27" font-weight="700" fill="#0f172a" text-anchor="middle">電力供應</text>
+  <text x="360" y="230" font-size="25" fill="#465366" text-anchor="middle">底層運作前提</text>
+</g>
+
+<!-- Tier 2: Telecom & Cloud -->
+<g class="n2">
+  <rect x="40" y="296" width="302" height="102" rx="4" fill="#ffffff" stroke="#1a4f82" stroke-width="2.2"/>
+  <text x="191" y="338" font-size="25" font-weight="700" fill="#0f172a" text-anchor="middle">電信、海纜與網路</text>
+  <text x="191" y="376" font-size="25" fill="#465366" text-anchor="middle">傳輸與備援路由</text>
+  <rect x="378" y="296" width="302" height="102" rx="4" fill="#ffffff" stroke="#1a4f82" stroke-width="2.2"/>
+  <text x="529" y="338" font-size="25" font-weight="700" fill="#0f172a" text-anchor="middle">資料中心與雲端</text>
+  <text x="529" y="376" font-size="25" fill="#465366" text-anchor="middle">算力與託管平台</text>
+</g>
+
+<!-- Tier 3: Shared Auth Bottleneck -->
+<g class="n3">
+  <rect x="76" y="452" width="568" height="160" rx="4" fill="#1a365d" stroke="#8a5520" stroke-width="2.8"/>
+  <rect x="76" y="452" width="568" height="6" fill="#c4935a"/>
+  <text x="360" y="494" font-size="25" font-weight="700" fill="#dcb27e" text-anchor="middle">共用單點風險</text>
+  <text x="360" y="534" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">集中式身分驗證與交換閘道</text>
+  <text x="360" y="578" font-size="25" fill="#e2e8f0" text-anchor="middle">驗證失效 → 多系統無法登入</text>
+</g>
+
+<!-- Tier 4: Business Services -->
+<g class="n4">
+  <rect x="40" y="656" width="302" height="72" rx="4" fill="#ffffff" stroke="#cdd6e4" stroke-width="2"/>
+  <text x="191" y="700" font-size="25" font-weight="700" fill="#0f172a" text-anchor="middle">政府資訊系統</text>
+  <rect x="378" y="656" width="302" height="72" rx="4" fill="#ffffff" stroke="#cdd6e4" stroke-width="2"/>
+  <text x="529" y="700" font-size="25" font-weight="700" fill="#0f172a" text-anchor="middle">交通與港埠調度</text>
+  <rect x="40" y="742" width="302" height="72" rx="4" fill="#ffffff" stroke="#cdd6e4" stroke-width="2"/>
+  <text x="191" y="786" font-size="25" font-weight="700" fill="#0f172a" text-anchor="middle">金融與支付服務</text>
+  <rect x="378" y="742" width="302" height="72" rx="4" fill="#ffffff" stroke="#cdd6e4" stroke-width="2"/>
+  <text x="529" y="786" font-size="25" font-weight="700" fill="#0f172a" text-anchor="middle">醫療與民生系統</text>
+</g>
+
+<!-- Tier 5: Outcome -->
+<g class="n5">
+  <rect x="140" y="864" width="440" height="82" rx="4" fill="#0f172a" stroke="#c4935a" stroke-width="2.5"/>
+  <text x="360" y="914" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">社會持續運作</text>
+</g>
+
+<rect x="40" y="974" width="640" height="80" rx="3" fill="#eaeff6" stroke="#cdd6e4"/>
+<rect x="40" y="974" width="5" height="80" fill="#8a5520"/>
+<text x="60" y="1008" font-size="25" fill="#0f172a">演練重點：不只測備援切換，也要測離線</text>
+<text x="60" y="1040" font-size="25" fill="#0f172a">備援、替代驗證與人工接手流程。</text>
+<text x="40" y="1092" font-size="25" fill="#465366">註：概念性相依示意，非特定機關拓樸。</text>
+</svg>

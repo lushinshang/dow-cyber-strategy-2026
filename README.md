@@ -12,7 +12,7 @@
 - `index.html`：主導讀頁（`briefing-dark` 古銅簡報社論風格＋十項戰略行動互動探索器）
 - `translation-zh.html`：15 頁官方非機密摘要全文繁體中文譯本
 - `dow-cyber-strategy-2026.md`：導讀 Markdown 原始稿
-- `images/`：無文字 Hero 封面（SVG＋`og-hero.jpg`）、官方 PDF 封面與部長備忘錄原圖、兩組雙版動態 SVG（2023 vs 2026 轉向、CEaaS 與 SI 邊界）
+- `images/`：無文字 16:9 古銅社論 Hero 封面（`hero-16x9.jpg`＋`og-hero.jpg`）、官方 PDF 封面與部長備忘錄原圖、六組雙版動態 SVG（上位政策脈絡、2023 vs 2026 轉向、CEaaS 與 SI 邊界、台灣三類讀者、關鍵基礎設施共用服務相依、AI 代理權限階梯與任務確保）
 - `share_post.md`：5 則純文字 LINE 分享文
 
 ## 原始來源
